@@ -119,76 +119,17 @@ class GatherProjectsTests(unittest.TestCase):
         self.assertEqual(len(repos), 51)
         self.assertTrue(all(not r["fork"] and not r["private"] for r in repos))
 
-    def test_merge_projects_preserves_curated_and_manual_entries(self) -> None:
-        existing = [
-            {
-                "title": "Supervised Thesis",
-                "institute": "ESTIN",
-                "year": "2024-2025",
-                "date": "2024-09-01",
-                "lastUpdated": "2025-01-01",
-                "description": "Manual entry",
-                "detailedDescription": "# Thesis",
-                "category": "Supervision",
-                "type": "Research Collaboration",
-                "status": "Done",
-                "tags": ["LLMs"],
-                "link": "",
-            },
-            {
-                "title": "Image Analyzer",
-                "institute": "GitHub",
-                "year": "2025",
-                "date": "2025-06-02",
-                "lastUpdated": "2025-06-27",
-                "description": "Curated summary",
-                "detailedDescription": "Old stats",
-                "category": "GitHub",
-                "type": "Development",
-                "status": "Done",
-                "tags": ["Vue", "Machine Learning"],
-                "link": "https://github.com/8-chems/ImageAnalyzer",
-            },
+    def test_deduplicate_projects_keeps_first_by_normalized_link(self) -> None:
+        projects = [
+            {"title": "Repo A", "link": "https://github.com/8-chems/RepoA"},
+            {"title": "Repo A Dup", "link": "https://github.com/8-chems/repoa/"},
+            {"title": "Repo B", "link": "https://github.com/8-chems/RepoB"},
+            {"title": "No Link 1", "link": ""},
+            {"title": "No Link 2", "link": ""},
         ]
-        fetched = [
-            {
-                "title": "Image Analyzer",
-                "institute": "GitHub",
-                "year": "2025",
-                "date": "2025-06-02",
-                "lastUpdated": "2026-03-01",
-                "description": "Generic description",
-                "detailedDescription": "New stats",
-                "category": "GitHub",
-                "type": "Development",
-                "status": "Done",
-                "tags": ["Vue"],
-                "link": "https://github.com/8-chems/ImageAnalyzer/",
-            },
-            {
-                "title": "New Repo",
-                "institute": "GitHub",
-                "year": "2026",
-                "date": "2026-03-10",
-                "lastUpdated": "2026-03-10",
-                "description": "Brand new",
-                "detailedDescription": "Brand new stats",
-                "category": "GitHub",
-                "type": "Development",
-                "status": "Done",
-                "tags": ["Python"],
-                "link": "https://github.com/8-chems/new-repo",
-            },
-        ]
-
-        merged = gp.merge_projects(existing, fetched, {"GitHub"}, overwrite=False)
-        self.assertEqual(len(merged), 3)
-        self.assertEqual(merged[0]["category"], "Supervision")
-        self.assertEqual(merged[1]["description"], "Curated summary")
-        self.assertEqual(merged[1]["tags"], ["Vue", "Machine Learning"])
-        self.assertEqual(merged[1]["lastUpdated"], "2026-03-01")
-        self.assertEqual(merged[1]["detailedDescription"], "New stats")
-        self.assertEqual(merged[2]["title"], "New Repo")
+        deduped = gp.deduplicate_projects(projects)
+        self.assertEqual(len(deduped), 4)
+        self.assertEqual([p["title"] for p in deduped], ["Repo A", "Repo B", "No Link 1", "No Link 2"])
 
     def test_existing_projects_json_schema(self) -> None:
         projects_path = Path(__file__).resolve().parent.parent / "data" / "projects.json"
@@ -203,10 +144,17 @@ class GatherProjectsTests(unittest.TestCase):
             self.assertEqual(missing, set(), f"Entry {index} missing keys: {missing}")
             self.assertIsInstance(entry["tags"], list)
 
-    def test_cli_dry_run_skips_writing(self) -> None:
+    def test_cli_dry_run_skips_writing_and_empty_fetch_refuses(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             out_path = Path(tmpdir) / "projects.json"
             with patch("gather_projects.fetch_github_repos", return_value=[]):
+                self.assertEqual(
+                    gp.main(["--github-only", "--output", str(out_path), "--dry-run"]),
+                    1,
+                )
+
+            sample_repo = {"name": "demo", "html_url": "https://github.com/8-chems/demo"}
+            with patch("gather_projects.fetch_github_repos", return_value=[sample_repo]):
                 exit_code = gp.main(
                     [
                         "--github-only",
@@ -219,24 +167,25 @@ class GatherProjectsTests(unittest.TestCase):
             self.assertFalse(out_path.exists())
 
     def test_missing_kaggle_credentials_behavior(self) -> None:
+        sample_repo = {"name": "demo", "html_url": "https://github.com/8-chems/demo"}
         with patch.dict("os.environ", {"KAGGLE_USERNAME": "", "KAGGLE_KEY": "", "KAGGLE_API_TOKEN": ""}, clear=False):
             with patch("gather_projects.Path.is_file", return_value=False):
                 self.assertFalse(gp.has_kaggle_credentials())
                 self.assertEqual(gp.main(["--kaggle-only"]), 1)
                 with tempfile.TemporaryDirectory() as tmpdir:
                     out_path = Path(tmpdir) / "projects.json"
-                    self.assertEqual(
-                        gp.main(
-                            [
-                                "--kaggle-only",
-                                "--allow-missing-kaggle-auth",
-                                "--output",
-                                str(out_path),
-                                "--dry-run",
-                            ]
-                        ),
-                        0,
-                    )
+                    with patch("gather_projects.fetch_github_repos", return_value=[sample_repo]):
+                        self.assertEqual(
+                            gp.main(
+                                [
+                                    "--allow-missing-kaggle-auth",
+                                    "--output",
+                                    str(out_path),
+                                    "--dry-run",
+                                ]
+                            ),
+                            0,
+                        )
 
     def test_prepare_kaggle_env_normalizes_empty_and_kgat_in_key(self) -> None:
         import os
@@ -268,23 +217,6 @@ class GatherProjectsTests(unittest.TestCase):
             self.assertEqual(mode, "KAGGLE_USERNAME+KAGGLE_KEY")
             self.assertEqual(os.environ.get("KAGGLE_KEY"), "abc123")
             self.assertNotIn("KAGGLE_API_TOKEN", os.environ)
-
-    def test_overwrite_replaces_only_fetched_categories(self) -> None:
-        existing = [
-            {"title": "Manual", "category": "Supervision", "link": ""},
-            {"title": "Old GH", "category": "GitHub", "link": "https://github.com/8-chems/old"},
-            {"title": "Old KG", "category": "Kaggle", "link": "https://www.kaggle.com/code/bchems/old"},
-        ]
-        fetched = [
-            {"title": "New GH", "category": "GitHub", "link": "https://github.com/8-chems/new"},
-        ]
-        merged = gp.merge_projects(existing, fetched, {"GitHub"}, overwrite=True)
-        self.assertEqual(len(merged), 3)
-        categories_titles = [(p["category"], p["title"]) for p in merged]
-        self.assertIn(("Supervision", "Manual"), categories_titles)
-        self.assertIn(("Kaggle", "Old KG"), categories_titles)
-        self.assertIn(("GitHub", "New GH"), categories_titles)
-        self.assertNotIn(("GitHub", "Old GH"), categories_titles)
 
 
 if __name__ == "__main__":

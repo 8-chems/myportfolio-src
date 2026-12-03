@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Gather GitHub repositories and Kaggle notebooks into data/projects.json."""
+"""Gather public GitHub repositories and public Kaggle notebooks into data/projects.json.
+
+The output file is fully rebuilt on every run: all previous entries are removed
+and replaced by the freshly fetched public projects.
+"""
 
 from __future__ import annotations
 
@@ -60,7 +64,7 @@ def extract_year(date_str: str) -> str:
 
 
 def normalize_link(url: str) -> str:
-    """Normalize a project URL for deduplication and merging."""
+    """Normalize a project URL for deduplication."""
     return url.strip().rstrip("/").lower()
 
 
@@ -74,6 +78,13 @@ def build_github_headers(token: str | None) -> dict[str, str]:
     if token:
         headers["Authorization"] = f"Bearer {token}"
     return headers
+
+
+def is_public_github_repo(repo: dict[str, Any]) -> bool:
+    """Return True only for repositories that are explicitly public."""
+    if repo.get("private"):
+        return False
+    return repo.get("visibility", "public") == "public"
 
 
 def fetch_github_repos(
@@ -114,7 +125,7 @@ def fetch_github_repos(
             break
 
         for repo in batch:
-            if repo.get("private"):
+            if not is_public_github_repo(repo):
                 continue
             if exclude_forks and repo.get("fork"):
                 continue
@@ -227,6 +238,30 @@ def has_kaggle_credentials() -> bool:
     return prepare_kaggle_env() != "none"
 
 
+def _get_attr(obj: Any, name: str, default: Any = None) -> Any:
+    """Safely read an attribute or dict key from a Kaggle SDK object or dict."""
+    if isinstance(obj, dict):
+        return obj.get(name, default)
+    return getattr(obj, name, default)
+
+
+def is_public_kaggle_kernel(kernel: Any, username: str) -> bool:
+    """Return True only for public notebooks owned by the given Kaggle user."""
+    for attr in ("isPrivate", "is_private"):
+        value = _get_attr(kernel, attr, None)
+        if value is None:
+            continue
+        if isinstance(value, str):
+            value = value.strip().lower() == "true"
+        if value:
+            return False
+
+    ref = str(_get_attr(kernel, "ref", "") or "").strip().lower()
+    if ref and not ref.startswith(f"{username.lower()}/"):
+        return False
+    return True
+
+
 def fetch_kaggle_kernels(username: str) -> list[Any]:
     """Fetch all public Kaggle notebooks/kernels for a user via the Kaggle API."""
     from kaggle.api.kaggle_api_extended import KaggleApi
@@ -250,7 +285,7 @@ def fetch_kaggle_kernels(username: str) -> list[Any]:
             )
             if not batch:
                 break
-            kernels.extend(batch)
+            kernels.extend(k for k in batch if is_public_kaggle_kernel(k, username))
             if len(batch) < page_size:
                 break
             page += 1
@@ -264,13 +299,6 @@ def fetch_kaggle_kernels(username: str) -> list[Any]:
         raise
 
     return kernels
-
-
-def _get_attr(obj: Any, name: str, default: Any = None) -> Any:
-    """Safely read an attribute or dict key from a Kaggle SDK object or dict."""
-    if isinstance(obj, dict):
-        return obj.get(name, default)
-    return getattr(obj, name, default)
 
 
 def normalize_kaggle_kernel(kernel: Any, fallback_user: str) -> dict[str, Any]:
@@ -325,82 +353,34 @@ def normalize_kaggle_kernel(kernel: Any, fallback_user: str) -> dict[str, Any]:
     }
 
 
-def _merge_single_project(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[str, Any]:
-    """Merge an incoming API project into an existing record, preserving curated text."""
-    merged = dict(existing)
-    if incoming.get("lastUpdated") and incoming["lastUpdated"] != "N/A":
-        merged["lastUpdated"] = incoming["lastUpdated"]
-    if (not merged.get("date") or merged["date"] == "N/A") and incoming.get("date", "N/A") != "N/A":
-        merged["date"] = incoming["date"]
-        merged["year"] = incoming["year"]
-    if not merged.get("year"):
-        merged["year"] = extract_year(merged.get("date", "N/A"))
-    if not merged.get("description") and incoming.get("description"):
-        merged["description"] = incoming["description"]
-    if not merged.get("tags") and incoming.get("tags"):
-        merged["tags"] = incoming["tags"]
-    if incoming.get("detailedDescription"):
-        merged["detailedDescription"] = incoming["detailedDescription"]
-    return merged
-
-
-def merge_projects(
-    existing_projects: list[dict[str, Any]],
-    fetched_projects: list[dict[str, Any]],
-    fetched_categories: set[str],
-    overwrite: bool = False,
-) -> list[dict[str, Any]]:
-    """Combine existing projects with newly fetched projects."""
-    if overwrite:
-        preserved = [
-            project
-            for project in existing_projects
-            if project.get("category") not in fetched_categories
-        ]
-        return preserved + fetched_projects
-
-    by_link: dict[str, dict[str, Any]] = {
-        normalize_link(p["link"]): p
-        for p in fetched_projects
-        if p.get("link")
-    }
-
+def deduplicate_projects(projects: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Remove duplicate projects (same normalized link), keeping the first occurrence."""
     result: list[dict[str, Any]] = []
-    seen_links: set[str] = set()
-
-    for existing in existing_projects:
-        link_key = normalize_link(existing.get("link", ""))
-        if link_key and link_key in by_link:
-            result.append(_merge_single_project(existing, by_link[link_key]))
-            seen_links.add(link_key)
-        else:
-            result.append(existing)
-            if link_key:
-                seen_links.add(link_key)
-
-    for incoming in fetched_projects:
-        link_key = normalize_link(incoming.get("link", ""))
-        if not link_key or link_key not in seen_links:
-            result.append(incoming)
-            if link_key:
-                seen_links.add(link_key)
-
+    seen: set[str] = set()
+    for project in projects:
+        key = normalize_link(project.get("link", ""))
+        if key:
+            if key in seen:
+                continue
+            seen.add(key)
+        result.append(project)
     return result
 
 
-def load_existing_projects(path: Path) -> list[dict[str, Any]]:
-    """Load existing projects from JSON file, returning an empty list if missing."""
+def count_existing_projects(path: Path) -> int:
+    """Return the number of entries currently in the output file (0 if missing/invalid)."""
     if not path.is_file():
-        return []
-    with path.open("r", encoding="utf-8") as handle:
-        data = json.load(handle)
-    if not isinstance(data, list):
-        raise ValueError(f"Expected a JSON list in {path}, got {type(data).__name__}")
-    return data
+        return 0
+    try:
+        with path.open("r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (json.JSONDecodeError, OSError):
+        return 0
+    return len(data) if isinstance(data, list) else 0
 
 
 def save_projects(path: Path, projects: list[dict[str, Any]]) -> None:
-    """Write projects list to disk formatted consistently."""
+    """Write projects list to disk, replacing any previous content."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="\n") as handle:
         json.dump(projects, handle, indent=2, ensure_ascii=False)
@@ -410,7 +390,10 @@ def save_projects(path: Path, projects: list[dict[str, Any]]) -> None:
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     """Parse command-line arguments."""
     parser = argparse.ArgumentParser(
-        description="Gather projects from GitHub and Kaggle APIs into data/projects.json."
+        description=(
+            "Rebuild data/projects.json from scratch using only public projects "
+            "from the GitHub and Kaggle APIs."
+        )
     )
     parser.add_argument(
         "--github-user",
@@ -431,22 +414,17 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--github-only",
         action="store_true",
-        help="Only fetch projects from GitHub.",
+        help="Only fetch projects from GitHub (the output will contain only GitHub projects).",
     )
     parser.add_argument(
         "--kaggle-only",
         action="store_true",
-        help="Only fetch projects from Kaggle.",
+        help="Only fetch projects from Kaggle (the output will contain only Kaggle projects).",
     )
     parser.add_argument(
         "--exclude-forks",
         action="store_true",
         help="Exclude forked repositories from GitHub results.",
-    )
-    parser.add_argument(
-        "--overwrite",
-        action="store_true",
-        help="Replace existing GitHub/Kaggle entries instead of merging curated fields.",
     )
     parser.add_argument(
         "--allow-missing-kaggle-auth",
@@ -456,7 +434,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Fetch and merge projects without writing the output file.",
+        help="Fetch projects without writing the output file.",
     )
     return parser.parse_args(argv)
 
@@ -472,11 +450,10 @@ def main(argv: list[str] | None = None) -> int:
     fetch_kaggle = not args.github_only
 
     fetched_projects: list[dict[str, Any]] = []
-    fetched_categories: set[str] = set()
 
     if fetch_github:
         github_token = os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
-        print(f"Fetching GitHub repositories for '{args.github_user}'...")
+        print(f"Fetching public GitHub repositories for '{args.github_user}'...")
         repos = fetch_github_repos(
             username=args.github_user,
             token=github_token,
@@ -484,8 +461,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         github_projects = [normalize_github_repo(repo) for repo in repos]
         fetched_projects.extend(github_projects)
-        fetched_categories.add("GitHub")
-        print(f"Fetched {len(github_projects)} GitHub repositories.")
+        print(f"Fetched {len(github_projects)} public GitHub repositories.")
 
     if fetch_kaggle:
         if not has_kaggle_credentials():
@@ -494,35 +470,43 @@ def main(argv: list[str] | None = None) -> int:
                 "(or KAGGLE_API_TOKEN) in environment variables / GitHub Secrets."
             )
             if args.allow_missing_kaggle_auth:
-                print(f"::warning::{message} Skipping Kaggle fetch.", file=sys.stderr)
+                print(
+                    f"::warning::{message} Skipping Kaggle fetch; "
+                    "previous Kaggle entries will NOT be kept.",
+                    file=sys.stderr,
+                )
             else:
                 print(f"Error: {message}", file=sys.stderr)
                 return 1
         else:
-            print(f"Fetching Kaggle notebooks for '{args.kaggle_user}'...")
+            print(f"Fetching public Kaggle notebooks for '{args.kaggle_user}'...")
             kernels = fetch_kaggle_kernels(args.kaggle_user)
             kaggle_projects = [
                 normalize_kaggle_kernel(kernel, args.kaggle_user) for kernel in kernels
             ]
             fetched_projects.extend(kaggle_projects)
-            fetched_categories.add("Kaggle")
-            print(f"Fetched {len(kaggle_projects)} Kaggle notebooks.")
+            print(f"Fetched {len(kaggle_projects)} public Kaggle notebooks.")
 
-    existing_projects = load_existing_projects(args.output)
-    merged = merge_projects(
-        existing_projects=existing_projects,
-        fetched_projects=fetched_projects,
-        fetched_categories=fetched_categories,
-        overwrite=args.overwrite,
+    projects = deduplicate_projects(fetched_projects)
+
+    if not projects:
+        print(
+            "Error: no public projects were fetched; refusing to overwrite "
+            f"{args.output} with an empty list.",
+            file=sys.stderr,
+        )
+        return 1
+
+    previous_count = count_existing_projects(args.output)
+    print(
+        f"Replacing {previous_count} previous entries with {len(projects)} public projects."
     )
-
-    print(f"Total projects after merge: {len(merged)} (was {len(existing_projects)}).")
 
     if args.dry_run:
         print("Dry run enabled; no files were modified.")
         return 0
 
-    save_projects(args.output, merged)
+    save_projects(args.output, projects)
     print(f"Saved projects to {args.output}.")
     return 0
 
