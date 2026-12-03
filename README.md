@@ -18,7 +18,7 @@ myportfolio-src/
 │   ├── hardskills.json
 │   ├── info.json
 │   ├── news.json
-│   ├── projects.json               # Auto-synced GitHub & Kaggle projects (+ manual entries)
+│   ├── projects.json               # Auto-synced public GitHub & Kaggle projects
 │   ├── research.json
 │   └── research_interests.json
 ├── scripts/
@@ -32,15 +32,14 @@ myportfolio-src/
 
 ## Automated Project Gathering (`scripts/gather_projects.py`)
 
-`scripts/gather_projects.py` queries the **GitHub REST API** and the **Kaggle API** to collect public repositories and notebooks and merges them into [`data/projects.json`](data/projects.json).
+`scripts/gather_projects.py` queries the **GitHub REST API** and the **Kaggle API** to collect your public repositories and public notebooks and rebuilds [`data/projects.json`](data/projects.json) from scratch.
 
-### How Merging Works
+### How Syncing Works
 
-By default, the script runs in **smart-merge** mode:
-- **Preserves manual entries** (any entry whose `category` is not `"GitHub"` or `"Kaggle"`).
-- **Preserves curated summaries and tags** on existing entries matched by `link`, while refreshing live metadata (`lastUpdated`, `date`, `year`, stars/forks, views/votes, and `detailedDescription`).
-- **Appends newly discovered projects** without creating duplicates.
-- Use `--overwrite` if you want to replace existing GitHub/Kaggle entries completely from the API responses.
+On every run, the script **overwrites** `data/projects.json` with the freshly fetched public projects:
+- **Public only:** Private GitHub repositories (`private: true` or `visibility != "public"`) and private Kaggle notebooks (`isPrivate: true`) are filtered out. If a previously public project becomes private or is deleted, it is automatically removed on the next sync.
+- **Deduplicates entries** by normalized `link` URL.
+- **Empty-fetch safety guard:** If 0 public projects are returned (e.g., due to a transient API issue), the script exits with an error and refuses to overwrite `data/projects.json` with an empty list.
 
 ### Project Entry Schema
 
