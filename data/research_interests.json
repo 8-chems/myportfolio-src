@@ -1,33 +1,118 @@
 [
-    {
-      "id": "data_reduction_optimization",
-      "title": "Data Reduction & Optimization",
-      "content": [
-        "Evolutionary algorithms",
-        "Statistical-based data reduction techniques"
-      ]
-    },
-    {
-      "id": "recommender_system",
-      "title": "Recommendation Systems",
-      "content": [
-        "Recommendation evaluation",
-        "Rating prediction",
-        "Recommendation ranking",
-        "Re-ranking",
-        "Scalability"
-      ]
-    },
-    {
-      "id": "semantic_web_open_linked_data",
-      "title": "Semantic Web & Open Linked Data",
-      "content": [
-        "Knowledge representation",
-        "Vectorization",
-        "Mining",
-        "Classification",
-        "Exploration"
-      ]
-    }
-  ]
-  
+  {
+    "id": "llms_knowledge_graphs",
+    "title": "Neuro-Symbolic AI: LLMs & Knowledge Graphs",
+    "shortTitle": "LLMs & Knowledge Graphs",
+    "badge": "Primary R&D Focus",
+    "icon": "share",
+    "color": "#4f46e5",
+    "summary": "Bridging the reasoning flexibility of Large Language Models with the formal precision of semantic Knowledge Graphs to mitigate hallucinations and deliver auditable AI in high-stakes domains.",
+    "topics": [
+      "Temporal Knowledge Graph Grounding: Designing end-to-end validation pipelines over temporal RDF graphs to verify factual claims in LLM outputs across healthcare, FinTech, and enterprise retail.",
+      "Taxonomy Alignment & Entity Resolution: Building schema-matching and entity-linking workflows that reconcile unstructured LLM outputs against canonical product and domain ontologies.",
+      "Hybrid Symbolic–Neural Verification: Combining deterministic SPARQL rule checking with Knowledge Graph Embedding scoring (TransE, RotatE) to produce calibrated claim confidence scores.",
+      "Corpus-to-Ontology Engineering: Transforming raw legal and regulatory corpora into queryable OWL/RDF semantic networks via NER, relation extraction, Protégé modeling, Apache Jena, and multi-hop SPARQL."
+    ],
+    "applications": [
+      "Factual Claim Auditing",
+      "Catalog & Pricing Integrity",
+      "Legal Semantic Search"
+    ],
+    "methods": [
+      "Temporal RDF Graphs",
+      "OWL / RDFS",
+      "SPARQL",
+      "TransE / RotatE",
+      "Graph Neural Networks",
+      "Entity Linking",
+      "Confidence Calibration"
+    ]
+  },
+  {
+    "id": "recommender_systems",
+    "title": "Recommender Systems & Behavioral Personalization",
+    "shortTitle": "Recommender Systems",
+    "badge": "PhD & Applied R&D",
+    "icon": "sparkles",
+    "color": "#2563eb",
+    "summary": "Architecting scalable retrieval and ranking engines that look beyond click-through accuracy to balance relevance, catalog diversity, novelty, and long-term user retention.",
+    "topics": [
+      "Multi-Objective Quality Optimization: Formulating evolutionary and re-ranking strategies that jointly optimize relevance, diversity, novelty, and long-tail catalog exposure.",
+      "Sequential & Session-Based Modeling: Capturing evolving user intent across short- and long-horizon interactions with Transformer4Rec, SASRec, BERT4Rec, GRU4Rec, and State Space Models (Mamba / SSM).",
+      "Two-Stage Retrieval & Learning to Rank: Combining two-tower candidate generation with contrastive learning, Siamese similarity, and downstream learning-to-rank pipelines.",
+      "Multimodal & Retention-Aware Personalization: Fusing visual and textual item representations while integrating browse-to-buy intent and churn-risk signals into ranking adjustments."
+    ],
+    "applications": [
+      "E-Commerce Discovery",
+      "Cross-Modal Visual Search",
+      "Retention-Aware Ranking"
+    ],
+    "methods": [
+      "Two-Tower Retrieval",
+      "Learning to Rank",
+      "Transformer4Rec",
+      "SASRec / BERT4Rec",
+      "Contrastive Learning",
+      "Novelty & Diversity",
+      "NDCG@K / MRR@K"
+    ]
+  },
+  {
+    "id": "applied_nlp_multimodal",
+    "title": "Applied NLP, Multimodal AI & Agentic RAG",
+    "shortTitle": "Multimodal NLP & RAG",
+    "badge": "Applied AI Systems",
+    "icon": "message",
+    "color": "#059669",
+    "summary": "Turning heterogeneous text, geospatial imagery, and structured tables into conversational, verifiable, and decision-ready intelligence for both technical teams and non-expert users.",
+    "topics": [
+      "Multimodal RAG & Agentic Workflows: Designing Retrieval-Augmented Generation pipelines and tool-using LLM agents over hybrid textual, vector (FAISS), and geospatial corpora.",
+      "Vision-to-Language Bridging: Textualizing remote-sensing semantic segmentation and computer vision outputs to power interactive multimodal LLM question answering.",
+      "Natural-Language-to-Analytics Interfaces: Translating plain-language prompts into automated statistical workflows, narrative interpretations, and interactive visualizations.",
+      "Information Retrieval & Language Understanding: Benchmarking retrieval pipelines over unranked, unvalidated corpora alongside BERT fine-tuning and automated misinformation detection."
+    ],
+    "applications": [
+      "Geospatial & Environmental Q&A",
+      "Self-Service Business Analytics",
+      "Domain IR Benchmarking"
+    ],
+    "methods": [
+      "RAG Pipelines",
+      "LangChain",
+      "LLM Agents",
+      "Multimodal LLMs",
+      "BERT Fine-Tuning",
+      "Semantic Segmentation",
+      "FAISS"
+    ]
+  },
+  {
+    "id": "optimization_statistical_ml",
+    "title": "Optimization, Forecasting & Decision Science",
+    "shortTitle": "Optimization & Forecasting",
+    "badge": "Mathematical Foundations",
+    "icon": "compass",
+    "color": "#d97706",
+    "summary": "Developing rigorous optimization, data reduction, and probabilistic forecasting frameworks for high-dimensional, uncertain, and resource-constrained operational environments.",
+    "topics": [
+      "Metaheuristics & Multi-Objective Search: Solving discrete, continuous, and combinatorial problems via genetic algorithms, evolutionary strategies, and linear/integer programming.",
+      "Statistical Data Reduction & Feature Geometry: Compressing large interaction matrices and noisy feature spaces with PCA, Kernel PCA, statistical data reduction, SMOTE, and anomaly detection.",
+      "Demand & Sequential Time-Series Forecasting: Modeling SKU-level demand, seasonality, promotions, and holiday signals using ARIMA, GARCH, Prophet, LSTM, and State Space Models.",
+      "Causal Experimentation & Risk Quantification: Evaluating interventions through A/B testing, causal inference, price elasticity, survival analysis, and Monte Carlo / VaR–CVaR simulation."
+    ],
+    "applications": [
+      "Inventory & Replenishment",
+      "Churn & CLV Modeling",
+      "A/B Experimentation"
+    ],
+    "methods": [
+      "Multi-Objective Opt.",
+      "Genetic Algorithms",
+      "Causal Inference",
+      "Experimental Design",
+      "ARIMA / Prophet / SSM",
+      "Bayesian Inference",
+      "VaR / CVaR"
+    ]
+  }
+]

@@ -1,33 +1,303 @@
 [
-    {
-      "title": "Project Management Tools",
-      "tools": [
-        { "name": "Jira", "url": "https://www.atlassian.com/software/jira",  "level": 8  },
-        { "name": "Confluence", "url": "https://www.atlassian.com/software/confluence",  "level": 9  },
-        { "name": "Trello", "url": "https://trello.com/" , "level": 8 },
-        { "name": "Slack", "url": "https://slack.com/" , "level": 8},
-        { "name": "Microsoft Teams", "url": "https://www.microsoft.com/en-us/microsoft-teams" , "level": 8}
-      ]
-    },
-    {
-      "title": "Programming Languages",
-      "tools": [
-        { "name": "Java", "url": "https://github.com/8-chems?tab=repositories&q=&type=source&language=java" , "level": 8},
-        { "name": "Python", "url": "https://github.com/8-chems?tab=repositories&q=&type=source&language=python" , "level": 9},
-        { "name": "Matlab", "url": "https://github.com/8-chems?tab=repositories&q=&type=source&language=matlab" , "level": 7},
-        { "name": "C#", "url": "https://github.com/8-chems?tab=repositories&q=&type=source&language=?" , "level": 6}
-      ]
-    },
-    {
-      "title": "Libraries & Tools",
-      "tools": [
-        { "name": "Surprise", "url": "http://surpriselib.com" , "level": 5},
-        { "name": "Pandas", "url": "https://pandas.pydata.org" , "level": 8},
-        { "name": "Keras", "url": "https://keras.io" , "level": 6},
-        { "name": "Mahout", "url": "https://mahout.apache.org" , "level": 9},
-        { "name": "Weka", "url": "https://www.cs.waikato.ac.nz/ml/weka/" , "level": 9},
-        { "name": "RankSys", "url": "https://github.com/RankSys/RankSys" , "level": 9}
-      ]
-    }
-  ]
-  
+  {
+    "id": "probabilistic-statistical-modelling",
+    "category": "Probabilistic & Statistical Modelling",
+    "shortLabel": "Proba & Stats",
+    "icon": "sigma",
+    "color": "#2563eb",
+    "groups": [
+      {
+        "name": "Inference & Experimentation",
+        "skills": [
+          "Hypothesis Testing",
+          "A/B Testing",
+          "Bayesian Statistics",
+          "Causal Inference",
+          "Experimental Design"
+        ]
+      },
+      {
+        "name": "Statistical & Risk Models",
+        "skills": [
+          "Regression Analysis",
+          "Survival Analysis",
+          "Price Elasticity Modeling",
+          "VaR / CVaR",
+          "Monte Carlo Simulation",
+          "Seasonality, Promotions & Holiday Signals"
+        ]
+      },
+      {
+        "name": "Search & Optimization",
+        "skills": [
+          "Discrete & Continuous Optimization",
+          "Linear & Integer Programming",
+          "Multi-Objective Optimization",
+          "Heuristic Methods",
+          "Genetic Algorithms",
+          "Evolutionary Strategies"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "machine-learning-models",
+    "category": "Machine Learning & Models",
+    "shortLabel": "ML & Models",
+    "icon": "cpu",
+    "color": "#7c3aed",
+    "groups": [
+      {
+        "name": "Regression & Statistical Forecasting Models",
+        "skills": [
+          "Linear & Regularized Regression",
+          "XGBoost & LightGBM Regressors",
+          "ARIMA / ARMA / GARCH",
+          "Prophet",
+          "CLV / LTV Modeling",
+          "Survival Models"
+        ]
+      },
+      {
+        "name": "Classification & Explainability",
+        "skills": [
+          "Classification",
+          "XGBoost",
+          "LightGBM",
+          "Random Forest",
+          "Churn Prediction (XGBoost + SHAP)",
+          "SMOTE",
+          "Cross-Validation"
+        ]
+      },
+      {
+        "name": "Clustering, Segmentation & Association",
+        "skills": [
+          "Clustering (K-Means, DBSCAN)",
+          "RFM Segmentation",
+          "Market Basket Analysis (Apriori, FP-Growth)",
+          "Dimensionality Reduction (PCA, Kernel PCA)",
+          "Feature Engineering"
+        ]
+      },
+      {
+        "name": "Deep Learning Models",
+        "skills": [
+          "PyTorch",
+          "TensorFlow",
+          "MLP",
+          "CNN",
+          "Siamese Networks",
+          "LSTM / GRU",
+          "Transformer",
+          "State Space Models (Mamba / SSM)",
+          "VAE",
+          "Contrastive Learning",
+          "Diffusion Models",
+          "Reinforcement Learning (DQN)"
+        ]
+      },
+      {
+        "name": "Recommendation Models",
+        "skills": [
+          "Collaborative Filtering",
+          "Content-Based & Hybrid Models",
+          "GRU4Rec",
+          "SASRec",
+          "BERT4Rec",
+          "Transformer4Rec",
+          "Two-Tower Retrieval",
+          "Learning to Rank",
+          "Novelty & Diversity Optimization",
+          "Browse-to-Buy Modeling",
+          "Long-Tail Catalog Exposure"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "data-types-modalities",
+    "category": "Data Types & Modalities",
+    "shortLabel": "Data Types",
+    "icon": "database",
+    "color": "#059669",
+    "groups": [
+      {
+        "name": "Tabular Data",
+        "skills": [
+          "Python (Pandas, NumPy, Scikit-learn)",
+          "SQL",
+          "EDA",
+          "Imputation",
+          "SMOTE",
+          "Target Encoding",
+          "Outlier Detection (IQR, Z-score, KNN)",
+          "Feature Selection",
+          "POS & Loyalty Data Integration"
+        ]
+      },
+      {
+        "name": "Text & NLP",
+        "skills": [
+          "Embeddings",
+          "BERT Fine-tuning",
+          "Text Mining",
+          "Fake News Detection",
+          "RAG Pipelines",
+          "LangChain",
+          "LLM Agents",
+          "LLM Evaluation & Catalog Quality"
+        ]
+      },
+      {
+        "name": "Graph & Relational Data",
+        "skills": [
+          "Knowledge Graphs (OWL/RDFS, RDF, SPARQL)",
+          "Ontology Engineering",
+          "Schema Matching & Entity Resolution",
+          "GNN",
+          "Contrastive Graph Learning",
+          "KG Embeddings",
+          "Temporal KG Reasoning"
+        ]
+      },
+      {
+        "name": "Time Series & Sequential",
+        "skills": [
+          "SKU-Level Forecasting (ARIMA, Prophet, LSTM)",
+          "Decomposition",
+          "Stationarity Testing",
+          "Session-based Modeling",
+          "Stock-out Risk & Replenishment Triggers"
+        ]
+      },
+      {
+        "name": "Multimodal & Vision",
+        "skills": [
+          "Multimodal Learning (Image + Text)",
+          "Computer Vision"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cloud-infrastructure",
+    "category": "Cloud & Infrastructure",
+    "shortLabel": "Cloud & Infra",
+    "icon": "cloud",
+    "color": "#d97706",
+    "groups": [
+      {
+        "name": "GCP & Cloud Services",
+        "skills": [
+          "Google Cloud Platform (GCP)",
+          "Cloud Run",
+          "Cloud Storage",
+          "BigQuery",
+          "Pub/Sub",
+          "Vertex AI",
+          "Cloud Build",
+          "Artifact Registry",
+          "Cloud Logging"
+        ]
+      },
+      {
+        "name": "Containers, IaC & CI/CD",
+        "skills": [
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "Infrastructure as Code (IaC)",
+          "CI/CD Pipelines",
+          "GitHub Actions",
+          "Linux",
+          "Bash Scripting",
+          "Git"
+        ]
+      },
+      {
+        "name": "Data Engineering & Model Serving",
+        "skills": [
+          "FastAPI",
+          "REST APIs",
+          "ETL Pipelines",
+          "Data Warehousing",
+          "Data Quality Frameworks",
+          "Feast (Feature Store)",
+          "MLflow",
+          "Kafka",
+          "Airflow"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visualisation-retail-bi",
+    "category": "Visualisation, Retail BI & KPIs",
+    "shortLabel": "BI & KPIs",
+    "icon": "barchart",
+    "color": "#dc2626",
+    "groups": [
+      {
+        "name": "Visualisation & Self-Service BI",
+        "skills": [
+          "Power BI",
+          "Tableau",
+          "Streamlit",
+          "Plotly",
+          "Matplotlib",
+          "Seaborn",
+          "Retail Heatmaps & Planogram Analytics"
+        ]
+      },
+      {
+        "name": "Retail & Assortment Analytics",
+        "skills": [
+          "Sales Performance & Margins",
+          "Sell-through & Inventory Efficiency",
+          "Category Management & Assortment Optimization",
+          "Pricing Validation & Anomaly Detection"
+        ]
+      },
+      {
+        "name": "Product, Ranking & Risk KPIs",
+        "skills": [
+          "CTR",
+          "Conversion Rate",
+          "Churn Rate",
+          "CLV / LTV",
+          "Revenue Impact",
+          "NDCG@K",
+          "MRR@K",
+          "AUC / F1",
+          "VaR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "business-collaboration",
+    "category": "Business Collaboration & Delivery",
+    "shortLabel": "Collaboration",
+    "icon": "users",
+    "color": "#0891b2",
+    "groups": [
+      {
+        "name": "Stakeholder & Strategy",
+        "skills": [
+          "Stakeholder Engagement & Requirements Gathering",
+          "Translating Business Needs into ML & Data Solutions",
+          "Cross-Functional Team Collaboration"
+        ]
+      },
+      {
+        "name": "Agile Delivery",
+        "skills": [
+          "Scrum",
+          "Jira",
+          "Confluence"
+        ]
+      }
+    ]
+  }
+]
