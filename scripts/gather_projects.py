@@ -183,20 +183,56 @@ def normalize_github_repo(repo: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def prepare_kaggle_env() -> str:
+    """Normalize Kaggle credential env vars and return the detected auth mode."""
+    for var in ("KAGGLE_USERNAME", "KAGGLE_KEY", "KAGGLE_API_TOKEN"):
+        raw = os.environ.get(var)
+        if raw is None:
+            continue
+        cleaned = raw.strip().strip('"').strip("'")
+        if cleaned:
+            os.environ[var] = cleaned
+        else:
+            os.environ.pop(var, None)
+
+    raw_key = os.environ.get("KAGGLE_KEY", "")
+    if raw_key.startswith("{"):
+        try:
+            payload = json.loads(raw_key)
+        except json.JSONDecodeError:
+            payload = {}
+        if isinstance(payload, dict):
+            if payload.get("username") and not os.environ.get("KAGGLE_USERNAME"):
+                os.environ["KAGGLE_USERNAME"] = str(payload["username"]).strip()
+            if payload.get("key"):
+                os.environ["KAGGLE_KEY"] = str(payload["key"]).strip()
+                raw_key = os.environ["KAGGLE_KEY"]
+
+    if raw_key.startswith("KGAT_") and not os.environ.get("KAGGLE_API_TOKEN"):
+        os.environ["KAGGLE_API_TOKEN"] = raw_key
+        os.environ.pop("KAGGLE_KEY", None)
+
+    if os.environ.get("KAGGLE_API_TOKEN"):
+        return "KAGGLE_API_TOKEN"
+    if os.environ.get("KAGGLE_USERNAME") and os.environ.get("KAGGLE_KEY"):
+        return "KAGGLE_USERNAME+KAGGLE_KEY"
+    kaggle_json = Path.home() / ".kaggle" / "kaggle.json"
+    if kaggle_json.is_file():
+        return "kaggle.json"
+    return "none"
+
+
 def has_kaggle_credentials() -> bool:
     """Return True if Kaggle API credentials are available via env vars or kaggle.json."""
-    if os.getenv("KAGGLE_API_TOKEN"):
-        return True
-    if os.getenv("KAGGLE_USERNAME") and os.getenv("KAGGLE_KEY"):
-        return True
-    kaggle_json = Path.home() / ".kaggle" / "kaggle.json"
-    return kaggle_json.is_file()
+    return prepare_kaggle_env() != "none"
 
 
 def fetch_kaggle_kernels(username: str) -> list[Any]:
     """Fetch all public Kaggle notebooks/kernels for a user via the Kaggle API."""
     from kaggle.api.kaggle_api_extended import KaggleApi
 
+    auth_mode = prepare_kaggle_env()
+    print(f"Authenticating with Kaggle API using {auth_mode}...")
     api = KaggleApi()
     api.authenticate()
 
@@ -204,19 +240,28 @@ def fetch_kaggle_kernels(username: str) -> list[Any]:
     page = 1
     page_size = 100
 
-    while True:
-        batch = api.kernels_list(
-            user=username,
-            page=page,
-            page_size=page_size,
-            sort_by="dateRun",
-        )
-        if not batch:
-            break
-        kernels.extend(batch)
-        if len(batch) < page_size:
-            break
-        page += 1
+    try:
+        while True:
+            batch = api.kernels_list(
+                user=username,
+                page=page,
+                page_size=page_size,
+                sort_by="dateRun",
+            )
+            if not batch:
+                break
+            kernels.extend(batch)
+            if len(batch) < page_size:
+                break
+            page += 1
+    except Exception as exc:
+        if "401" in str(exc):
+            raise RuntimeError(
+                f"Kaggle API returned 401 Unauthorized (auth mode: {auth_mode}). "
+                "Verify that your Kaggle token/key in GitHub Secrets is active (not expired or revoked): "
+                "use KAGGLE_API_TOKEN for 'KGAT_...' tokens, or KAGGLE_USERNAME + KAGGLE_KEY for legacy kaggle.json keys."
+            ) from exc
+        raise
 
     return kernels
 

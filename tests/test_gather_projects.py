@@ -238,6 +238,37 @@ class GatherProjectsTests(unittest.TestCase):
                         0,
                     )
 
+    def test_prepare_kaggle_env_normalizes_empty_and_kgat_in_key(self) -> None:
+        import os
+
+        with patch.dict(
+            "os.environ",
+            {
+                "KAGGLE_USERNAME": " bchems ",
+                "KAGGLE_KEY": "KGAT_example_token_123",
+                "KAGGLE_API_TOKEN": "",
+            },
+            clear=False,
+        ):
+            mode = gp.prepare_kaggle_env()
+            self.assertEqual(mode, "KAGGLE_API_TOKEN")
+            self.assertEqual(os.environ.get("KAGGLE_API_TOKEN"), "KGAT_example_token_123")
+            self.assertNotIn("KAGGLE_KEY", os.environ)
+
+        with patch.dict(
+            "os.environ",
+            {
+                "KAGGLE_USERNAME": "bchems",
+                "KAGGLE_KEY": '{"username":"bchems","key":"abc123"}',
+                "KAGGLE_API_TOKEN": "",
+            },
+            clear=False,
+        ):
+            mode = gp.prepare_kaggle_env()
+            self.assertEqual(mode, "KAGGLE_USERNAME+KAGGLE_KEY")
+            self.assertEqual(os.environ.get("KAGGLE_KEY"), "abc123")
+            self.assertNotIn("KAGGLE_API_TOKEN", os.environ)
+
     def test_overwrite_replaces_only_fetched_categories(self) -> None:
         existing = [
             {"title": "Manual", "category": "Supervision", "link": ""},
