@@ -1,0 +1,28 @@
+[
+  {
+    "id": "news-2025-06-15-ai-research-milestone",
+    "category": "news",
+    "title": "AI Research Milestone",
+    "text": "News (2025-06-15, AI): ## AI Research Milestone\n\nDetails about the recent advancements in AI.\n\n**Highlights:**\n- New benchmarks passed\n- Increased efficiency\n- Open-source release",
+    "keywords": [
+      "AI",
+      "LLM",
+      "Open Source",
+      "Breakthrough"
+    ],
+    "url": ""
+  },
+  {
+    "id": "news-2025-07-01-security-conference-2025",
+    "category": "news",
+    "title": "Security Conference 2025",
+    "text": "News (2025-07-01, Cybersecurity): ### Security Talk Summary\n\nChemseddine discussed:\n- Prompt injection examples\n- Mitigation strategies\n- Future of LLM safety",
+    "keywords": [
+      "Cybersecurity",
+      "Conference",
+      "Security",
+      "Talk"
+    ],
+    "url": ""
+  }
+]

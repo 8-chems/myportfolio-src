@@ -1,0 +1,77 @@
+name: Update Chatbot Knowledge and Embeddings
+
+on:
+  schedule:
+    # Runs every Monday at 07:00 UTC (after update-projects.yml)
+    - cron: "0 7 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - "data/*.json"
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Sentence-Transformers embedding model"
+        required: false
+        default: "sentence-transformers/all-MiniLM-L6-v2"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  index-and-embed:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-ai.txt
+
+      - name: Cache HuggingFace model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-embed-${{ runner.os }}-${{ inputs.model || 'sentence-transformers/all-MiniLM-L6-v2' }}
+
+      - name: Install AI embedding dependencies (CPU)
+        run: |
+          python -m pip install --upgrade pip
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-ai.txt
+
+      - name: Build knowledge files from data/*.json
+        run: python scripts/build_knowledge.py
+
+      - name: Fetch Blogger articles via Google Blogger API
+        env:
+          BLOGGER_API_KEY: ${{ secrets.BLOGGER_API_KEY }}
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID || vars.BLOGGER_BLOG_ID }}
+          BLOGGER_BLOG_URL: ${{ secrets.BLOGGER_BLOG_URL || vars.BLOGGER_BLOG_URL }}
+        run: python scripts/gather_blogger.py --allow-missing-auth
+
+      - name: Generate incremental embeddings
+        env:
+          EMBED_MODEL: ${{ inputs.model || 'sentence-transformers/all-MiniLM-L6-v2' }}
+        run: python scripts/generate_embeddings.py --backend local
+
+      - name: Run test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Commit and push updated knowledge and embeddings
+        run: |
+          if [ -z "$(git status --porcelain ai/)" ]; then
+            echo "No changes detected in ai/."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai/knowledge/ ai/embeddings/vectors.json
+          git commit -m "chore: update chatbot knowledge and embeddings [skip ci]"
+          git push

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "pub-an-overlapping-clustering-approach-for-precision-diversity-a",
+    "category": "research",
+    "title": "An Overlapping Clustering Approach for Precision, Diversity and Novelty-Aware Recommendations.",
+    "text": "Published research paper (2021) in Expert Systems with Applications. Title: An Overlapping Clustering Approach for Precision, Diversity and Novelty-Aware Recommendations.. Authors: Chemseddine Berbague, Karabadji Nour El-Islem, Seridi Hassina, Panagiotis Symeionidis, Yannis Manopolous, Wajdi Dhifli.",
+    "keywords": [
+      "publication",
+      "research",
+      "Expert Systems with Applications",
+      "2021"
+    ],
+    "url": "https://doi.org/10.1016/j.eswa.2021.114917"
+  },
+  {
+    "id": "pub-safe-and-effective-recommendation-of-drug-combinations-based",
+    "category": "research",
+    "title": "Safe and effective recommendation of drug combinations based on matrix co-factorization",
+    "text": "Published research paper (2023) in IEEE 36th international symposium on computer-based medical systems.. Title: Safe and effective recommendation of drug combinations based on matrix co-factorization. Authors: P Symeonidis, L Bellinazzi, C Berbague, M Zanker.",
+    "keywords": [
+      "publication",
+      "research",
+      "IEEE 36th international symposium on computer-based medical systems.",
+      "2023"
+    ],
+    "url": "https://ieeexplore.ieee.org/abstract/document/10178804/"
+  },
+  {
+    "id": "pub-sequence-aware-news-recommendations-by-combining-intra-with-",
+    "category": "research",
+    "title": "Sequence-aware news recommendations by combining intra-with inter-session user information.",
+    "text": "Published research paper (2022) in Information Retrieval Journal. Title: Sequence-aware news recommendations by combining intra-with inter-session user information.. Authors: P Symeonidis, D Chaltsev, C Berbague, M Zanker.",
+    "keywords": [
+      "publication",
+      "research",
+      "Information Retrieval Journal",
+      "2022"
+    ],
+    "url": "https://link.springer.com/article/10.1007/s10791-022-09415-w"
+  },
+  {
+    "id": "interest-llms-knowledge-graphs",
+    "category": "research",
+    "title": "Neuro-Symbolic AI: LLMs & Knowledge Graphs",
+    "text": "Research area (Primary R&D Focus): Bridging the reasoning flexibility of Large Language Models with the formal precision of semantic Knowledge Graphs to mitigate hallucinations and deliver auditable AI in high-stakes domains. Temporal Knowledge Graph Grounding: Designing end-to-end validation pipelines over temporal RDF graphs to verify factual claims in LLM outputs across healthcare, FinTech, and enterprise retail. Taxonomy Alignment & Entity Resolution: Building schema-matching and entity-linking workflows that reconcile unstructured LLM outputs against canonical product and domain ontologies. Hybrid Symbolic–Neural Verification: Combining deterministic SPARQL rule checking with Knowledge Graph Embedding scoring (TransE, RotatE) to produce calibrated claim confidence scores. Corpus-to-Ontology Engineering: Transforming raw legal and regulatory corpora into queryable OWL/RDF semantic networks via NER, relation extraction, Protégé modeling, Apache Jena, and multi-hop SPARQL. Applications: Factual Claim Auditing, Catalog & Pricing Integrity, Legal Semantic Search. Methods: Temporal RDF Graphs, OWL / RDFS, SPARQL, TransE / RotatE, Graph Neural Networks, Entity Linking, Confidence Calibration.",
+    "keywords": [
+      "Neuro-Symbolic AI: LLMs & Knowledge Graphs",
+      "Temporal RDF Graphs",
+      "OWL / RDFS",
+      "SPARQL",
+      "TransE / RotatE",
+      "Graph Neural Networks",
+      "Entity Linking",
+      "Confidence Calibration",
+      "Factual Claim Auditing",
+      "Catalog & Pricing Integrity",
+      "Legal Semantic Search"
+    ],
+    "url": ""
+  },
+  {
+    "id": "interest-recommender-systems",
+    "category": "research",
+    "title": "Recommender Systems & Behavioral Personalization",
+    "text": "Research area (PhD & Applied R&D): Architecting scalable retrieval and ranking engines that look beyond click-through accuracy to balance relevance, catalog diversity, novelty, and long-term user retention. Multi-Objective Quality Optimization: Formulating evolutionary and re-ranking strategies that jointly optimize relevance, diversity, novelty, and long-tail catalog exposure. Sequential & Session-Based Modeling: Capturing evolving user intent across short- and long-horizon interactions with Transformer4Rec, SASRec, BERT4Rec, GRU4Rec, and State Space Models (Mamba / SSM). Two-Stage Retrieval & Learning to Rank: Combining two-tower candidate generation with contrastive learning, Siamese similarity, and downstream learning-to-rank pipelines. Multimodal & Retention-Aware Personalization: Fusing visual and textual item representations while integrating browse-to-buy intent and churn-risk signals into ranking adjustments. Applications: E-Commerce Discovery, Cross-Modal Visual Search, Retention-Aware Ranking. Methods: Two-Tower Retrieval, Learning to Rank, Transformer4Rec, SASRec / BERT4Rec, Contrastive Learning, Novelty & Diversity, NDCG@K / MRR@K.",
+    "keywords": [
+      "Recommender Systems & Behavioral Personalization",
+      "Two-Tower Retrieval",
+      "Learning to Rank",
+      "Transformer4Rec",
+      "SASRec / BERT4Rec",
+      "Contrastive Learning",
+      "Novelty & Diversity",
+      "NDCG@K / MRR@K",
+      "E-Commerce Discovery",
+      "Cross-Modal Visual Search",
+      "Retention-Aware Ranking"
+    ],
+    "url": ""
+  },
+  {
+    "id": "interest-applied-nlp-multimodal",
+    "category": "research",
+    "title": "Applied NLP, Multimodal AI & Agentic RAG",
+    "text": "Research area (Applied AI Systems): Turning heterogeneous text, geospatial imagery, and structured tables into conversational, verifiable, and decision-ready intelligence for both technical teams and non-expert users. Multimodal RAG & Agentic Workflows: Designing Retrieval-Augmented Generation pipelines and tool-using LLM agents over hybrid textual, vector (FAISS), and geospatial corpora. Vision-to-Language Bridging: Textualizing remote-sensing semantic segmentation and computer vision outputs to power interactive multimodal LLM question answering. Natural-Language-to-Analytics Interfaces: Translating plain-language prompts into automated statistical workflows, narrative interpretations, and interactive visualizations. Information Retrieval & Language Understanding: Benchmarking retrieval pipelines over unranked, unvalidated corpora alongside BERT fine-tuning and automated misinformation detection. Applications: Geospatial & Environmental Q&A, Self-Service Business Analytics, Domain IR Benchmarking. Methods: RAG Pipelines, LangChain, LLM Agents, Multimodal LLMs, BERT Fine-Tuning, Semantic Segmentation, FAISS.",
+    "keywords": [
+      "Applied NLP, Multimodal AI & Agentic RAG",
+      "RAG Pipelines",
+      "LangChain",
+      "LLM Agents",
+      "Multimodal LLMs",
+      "BERT Fine-Tuning",
+      "Semantic Segmentation",
+      "FAISS",
+      "Geospatial & Environmental Q&A",
+      "Self-Service Business Analytics",
+      "Domain IR Benchmarking"
+    ],
+    "url": ""
+  },
+  {
+    "id": "interest-optimization-statistical-ml",
+    "category": "research",
+    "title": "Optimization, Forecasting & Decision Science",
+    "text": "Research area (Mathematical Foundations): Developing rigorous optimization, data reduction, and probabilistic forecasting frameworks for high-dimensional, uncertain, and resource-constrained operational environments. Metaheuristics & Multi-Objective Search: Solving discrete, continuous, and combinatorial problems via genetic algorithms, evolutionary strategies, and linear/integer programming. Statistical Data Reduction & Feature Geometry: Compressing large interaction matrices and noisy feature spaces with PCA, Kernel PCA, statistical data reduction, SMOTE, and anomaly detection. Demand & Sequential Time-Series Forecasting: Modeling SKU-level demand, seasonality, promotions, and holiday signals using ARIMA, GARCH, Prophet, LSTM, and State Space Models. Causal Experimentation & Risk Quantification: Evaluating interventions through A/B testing, causal inference, price elasticity, survival analysis, and Monte Carlo / VaR–CVaR simulation. Applications: Inventory & Replenishment, Churn & CLV Modeling, A/B Experimentation. Methods: Multi-Objective Opt., Genetic Algorithms, Causal Inference, Experimental Design, ARIMA / Prophet / SSM, Bayesian Inference, VaR / CVaR.",
+    "keywords": [
+      "Optimization, Forecasting & Decision Science",
+      "Multi-Objective Opt.",
+      "Genetic Algorithms",
+      "Causal Inference",
+      "Experimental Design",
+      "ARIMA / Prophet / SSM",
+      "Bayesian Inference",
+      "VaR / CVaR",
+      "Inventory & Replenishment",
+      "Churn & CLV Modeling",
+      "A/B Experimentation"
+    ],
+    "url": ""
+  }
+]

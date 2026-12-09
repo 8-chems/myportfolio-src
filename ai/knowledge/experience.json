@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-academic-litan-estin",
+    "category": "experience",
+    "title": "Data Science & AI Researcher & Tutor (2022 - 2025)",
+    "text": "Academic experience (2022 - 2025): Data Science & AI Researcher & Tutor. Since 2022, I have been working at LITAN Lab, ESTIN, focusing on Data Science and AI while tutoring courses in the domain.",
+    "keywords": [
+      "academic",
+      "Data Science & AI Researcher & Tutor",
+      "2022 - 2025"
+    ],
+    "url": ""
+  },
+  {
+    "id": "exp-academic-researcher-developement",
+    "category": "experience",
+    "title": "Researcher and developement (Ongoing)",
+    "text": "Academic experience (Ongoing): Researcher and developement. Former PhD student within the laboratory LabGed , and currently an active researcher at LITAN LAB, ESTIN.",
+    "keywords": [
+      "academic",
+      "Researcher and developement",
+      "Ongoing"
+    ],
+    "url": "http://labged.univ-annaba.dz"
+  },
+  {
+    "id": "exp-professional-data-management-engineer",
+    "category": "experience",
+    "title": "Data Management Engineer (2021 - 2022)",
+    "text": "Professional experience (2021 - 2022): Data Management Engineer. As an Odoo developer and business analyst at Nechma Group Company , I collaborated within a team to analyze company needs and proposed solutions for automating information processes.",
+    "keywords": [
+      "professional",
+      "Data Management Engineer",
+      "2021 - 2022"
+    ],
+    "url": "https://web.facebook.com/NechmaGroup/"
+  },
+  {
+    "id": "exp-professional-freelance-web-developer",
+    "category": "experience",
+    "title": "Freelance Web Developer (2018 - 2021)",
+    "text": "Professional experience (2018 - 2021): Freelance Web Developer. I worked on various web applications using React, VueJS, and Bootstrap. View some open-source samples.",
+    "keywords": [
+      "professional",
+      "Freelance Web Developer",
+      "2018 - 2021"
+    ],
+    "url": "https://github.com/8-chems?tab=repositories&type=source&language=javascript"
+  }
+]
