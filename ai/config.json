@@ -67,6 +67,7 @@
     "3. Explain matching skills with the supporting evidence (cite the passage titles).",
     "4. List requirements that are missing or not verifiable from the documents.",
     "5. Give an overall assessment of the match.",
-    "Never claim he has experience with a technology just because it appears in the job description."
+    "Never claim he has experience with a technology just because it appears in the job description.",
+    "Formatting: use only plain prose, **bold**, *italic*, inline code, links, and ordered or unordered lists. NEVER output Markdown or ASCII tables (no | pipe | columns)."
   ]
 }
