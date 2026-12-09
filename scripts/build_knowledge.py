@@ -244,11 +244,28 @@ def build_research_docs(data_dir: Path) -> list[dict[str, Any]]:
     return docs
 
 
+def _is_boilerplate_project(category: str, description: str) -> bool:
+    """Return True for auto-generated placeholder project descriptions."""
+    desc = description.strip()
+    if not desc:
+        return True
+    if category.lower() == "kaggle" and desc.endswith("exploring machine learning and data analysis workflows."):
+        return True
+    if category.lower() == "github" and re.fullmatch(r"A .+ project hosted on GitHub\.", desc):
+        return True
+    return False
+
+
 def build_project_docs(data_dir: Path) -> list[dict[str, Any]]:
-    """Build project documents from data/projects.json."""
+    """Build high-signal project documents and a domain overview from data/projects.json."""
     projects = load_json(data_dir / "projects.json") or []
     docs: list[dict[str, Any]] = []
     seen: set[str] = set()
+
+    total_gh = sum(1 for p in projects if str(p.get("category") or "").lower() == "github")
+    total_kg = sum(1 for p in projects if str(p.get("category") or "").lower() == "kaggle")
+    tag_counts: dict[str, int] = {}
+    highlights: list[str] = []
 
     for proj in projects:
         title = str(proj.get("title") or "Project").strip()
@@ -259,6 +276,14 @@ def build_project_docs(data_dir: Path) -> list[dict[str, Any]]:
         description = str(proj.get("description") or "").strip()
         tags = [str(t).strip() for t in (proj.get("tags") or []) if str(t).strip()]
         url = str(proj.get("link") or "").strip()
+
+        if _is_boilerplate_project(category, description):
+            continue
+
+        for t in tags:
+            tag_counts[t] = tag_counts.get(t, 0) + 1
+        if len(highlights) < 15:
+            highlights.append(f"{title} ({description[:120].rstrip('.')})" if description else title)
 
         meta = [f"Platform: {category}"]
         if proj_type:
@@ -286,6 +311,29 @@ def build_project_docs(data_dir: Path) -> list[dict[str, Any]]:
                 "url": url,
             }
         )
+
+    top_tags = [t for t, _ in sorted(tag_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:15]]
+    overview_parts = [
+        f"Portfolio projects summary: {total_gh} GitHub repositories ({len(docs)} with detailed documentation) and {total_kg} Kaggle notebooks.",
+    ]
+    if top_tags:
+        overview_parts.append(f"Main technologies and domains: {', '.join(top_tags)}.")
+    if highlights:
+        overview_parts.append("Notable documented projects: " + "; ".join(highlights) + ".")
+
+    docs.insert(
+        0,
+        {
+            "id": "projects-overview",
+            "category": "projects",
+            "title": "Data Science, AI & Software Projects Overview",
+            "text": " ".join(overview_parts),
+            "keywords": list(dict.fromkeys([
+                "projects", "data science", "machine learning", "AI", "GitHub", "Kaggle", "overview", *top_tags
+            ])),
+            "url": "https://github.com/8-chems",
+        },
+    )
     return docs
 
 
