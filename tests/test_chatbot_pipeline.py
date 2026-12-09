@@ -81,7 +81,9 @@ class ChatbotPipelineTests(unittest.TestCase):
         self.assertEqual([p["id"] for p in posts], ["1", "2"])
 
     def test_blogger_missing_auth_behavior(self) -> None:
-        with patch.dict("os.environ", {"BLOGGER_API_KEY": "", "BLOGGER_BLOG_ID": "", "BLOGGER_BLOG_URL": ""}, clear=False):
+        with patch("gather_blogger.load_dotenv_if_present"), patch.dict(
+            "os.environ", {"BLOGGER_API_KEY": "", "BLOGGER_BLOG_ID": "", "BLOGGER_BLOG_URL": ""}, clear=False
+        ):
             self.assertEqual(gb.main([]), 1)
             with tempfile.TemporaryDirectory() as tmpdir:
                 out = Path(tmpdir) / "blogger.json"

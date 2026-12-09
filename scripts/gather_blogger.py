@@ -248,6 +248,23 @@ def normalize_blogger_posts(
     return docs
 
 
+def load_dotenv_if_present(env_path: Path) -> None:
+    """Populate os.environ from a .env file without overriding existing env vars."""
+    if not env_path.is_file():
+        return
+    for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        if key.startswith("export "):
+            key = key[7:].strip()
+        value = value.strip().strip('"').strip("'")
+        if key and key not in os.environ:
+            os.environ[key] = value
+
+
 def save_documents(path: Path, docs: list[dict[str, Any]]) -> bool:
     """Write knowledge documents deterministically; return True if file content changed."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -300,6 +317,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     """Run the Blogger article indexing pipeline."""
+    load_dotenv_if_present(ROOT / ".env")
     args = parse_args(argv)
     api_key = (os.getenv("BLOGGER_API_KEY") or "").strip()
     blog_id_arg = (args.blog_id or "").strip()
