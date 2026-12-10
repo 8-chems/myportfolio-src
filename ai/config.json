@@ -16,7 +16,8 @@
     "research",
     "projects",
     "news",
-    "blogger"
+    "blogger",
+    "cv"
   ],
   "retrieval": {
     "top_k": 8,

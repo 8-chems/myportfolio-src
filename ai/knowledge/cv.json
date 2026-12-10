@@ -1,0 +1,104 @@
+[
+  {
+    "id": "cv-summary",
+    "category": "cv",
+    "title": "CV — Professional Summary",
+    "text": "CHEMSEDDINE BERBAGUE\nData Scientist & ML Engineer — Retail Analytics & Recommendation Systems\n@8.chems@gmail.com Paris, France 8-chems 8-chems\nkaggle.com/bchems 8-chems.blogspot.com\n\nData Scientist and ML Engineer (PhD-trained) specializing inrecommendation systems, customer intelligence, and applied optimization. Builds and ships end-toend ML pipelines for product recommendation, customer segmentation, demand forecasting, churn prediction, market basket analysis, and inventory optimization. PhDdeveloped methods applied directly to e-commerce personalization and retail product\ndiscovery (+15% conversion). Combines collaborative filtering, session-based deep\nlearning, and business intelligence to deliver customer-centric, production-ready solutions — backed by an 80+ notebook portfolio of applied retail and e-commerce data\nscience work.",
+    "keywords": [
+      "CV",
+      "resume",
+      "summary",
+      "Paris",
+      "France",
+      "data scientist",
+      "ML engineer",
+      "recommendation systems"
+    ],
+    "url": "https://github.com/8-chems"
+  },
+  {
+    "id": "cv-competencies",
+    "category": "cv",
+    "title": "CV — Core Competencies & Technical Stack",
+    "text": "Retail Analytics & BI\nSales performance, margins, sellthrough, inventory efficiency\nCategory management & assortment optimization\nPower BI, BigQuery, GCP, Plotly\n— KPI dashboards & executive\nreporting\nRetail heatmaps, planogram analytics, self-service BI\nRecommendation Systems\nCollaborative filtering, contentbased, hybrid models\nSequential & session-based recommendation (GRU4Rec, SASRec,\nBERT4Rec, Transformer4Rec)\nTwo-tower retrieval, learning to\nrank, novelty & diversity optimization\nBrowse-to-buy modeling, long-tail\ncatalog exposure\nCustomer Intelligence\nRFM segmentation, K-Means, DBSCAN — high-value / at-risk /\ndormant cohorts\nChurn prediction (XGBoost, SHAP\nexplainability)\nCLV modeling, loyalty analytics\nA/B testing, experimentation design\nForecasting & Inventory\nSKU-level forecasting: ARIMA,\nProphet, LSTM\nSeasonality, promotions & holiday\nsignals\nStock-out risk, replenishment triggers\nPrice elasticity modeling\nML & Data Engineering\nPython (Pandas, NumPy, Scikitlearn), SQL\nXGBoost, LightGBM, PyTorch,\nTensorFlow\nETL pipelines, data warehousing,\ndata quality frameworks\nPOS & loyalty data integration\nMarket basket analysis (Apriori,\nFP-Growth)\nCloud & DevOps\nDocker, Kubernetes, Terraform\nRecommendation SystemsClient Behavior AnalysisPredictive Data QualityMul\nRetail & E-commerceLLM EvaluationValidationStreamlitPower BIFastAPIFas\nGoogle Cloud Platform (Cloud\nRun, Cloud Storage, BigQuery,\nPub/Sub)\nVertex AI, Cloud Build, Artifact\nRegistry, Cloud Logging\nCI/CD pipelines, GitHub Actions,\nCloud Build\nLinux, Bash scripting, Git, Infrastructure as Code (IaC)\nBusiness Collaboration\nStakeholder engagement & requirements gathering\nAgile delivery (Scrum, Jira, Confluence)\nTranslating business needs into ML\n& data solutions\nCross-functional team collaboration",
+    "keywords": [
+      "CV",
+      "competencies",
+      "skills",
+      "Retail Analytics",
+      "BI",
+      "Recommendation Systems",
+      "Customer Intelligence",
+      "Forecasting",
+      "ML",
+      "Cloud",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "url": ""
+  },
+  {
+    "id": "cv-experience",
+    "category": "cv",
+    "title": "CV — Professional & Research Experience (LIPADE, LITAN, Nechma, UX Lab, LABGED)",
+    "text": "Data Science & Engineering\nSep 2025 – Present\nData Scientist / R&D Engineer — Knowledge Graphs & LLM Data Quality\nLIPADE Paris, France\nBuilt an autonomous fact-checking pipeline for retail and e-commerce catalogs, validating LLM-generated product descriptions, attributes, and customer-behavior\ninsights against structured knowledge graphs to prevent bad pricing, mismatched\nattributes, and poor personalization\nBuilt schema matching and entity resolution pipelines to align LLM-generated product data with catalog taxonomies, combined with SPARQL-based rule validation and\ngraph embedding models to produce confidence scores for each claim\nUsed claim confidence scores to flag likely-inaccurate LLM-generated product/catalog\nentries, prioritizing them for review before reaching downstream retail systems\nExtended validation to flag pricing anomalies and mismatched attribute-price combinations before publication, reducing pricing errors reaching production catalogs\nShipped Power BI dashboards tracking KPIs ;iterated on KPI definitions with business stakeholders to optimize model adoption and reduce false-positive rate\nExposed the fact-checking and confidence-scoring pipeline via FastAPI endpoints for\nintegration into downstream retail systems\nMar 2022 – Aug 2025\nData Scientist / R&D Engineer — Applied Recommendation Systems\nLITAN Béjaïa, Algeria\nMultimodal Recipe Recommender:Built and deployed a multimodal recommendation system fusing product image and text representations to improve item\ndiscovery and relevance — directly transferable to retail visual search and catalog\nmatching\nNews Recommendation:Built an LLM-driven content recommendation pipeline\nusing text mining to model article content and reading preferences, improving personalized ranking — same techniques apply to product recommendation and browseto-buy ranking in retail\nClient Behavior & Churn:Analyzed user engagement and reading/consumption\npatterns to identify at-risk (churn-prone) users, feeding retention-focused adjustments into the ranking pipeline\nDashboarding & Serving:Deployed recommendation models via FastAPI endpoints for real-time inference; built Streamlit dashboards for stakeholders to monitor recommendation quality and engagement KPIs — stack: ·\ntimodal LearningConfidence ScoringKnowledge GraphsSchema MatchingComputer VisionKPI MonitoringChurn AnalysisOptimizationText MiningAnalyticsSPARQLBigqueryPythonPythonPricing\ntAPILLMsNLP\nERP Business Analyst\nNechma Technology\nNov 2020 – Mar 2022 Annaba, Algeria\nERP & Retail Operations:Customized Odoo modules across Sales, Inventory,\nAccounting, and HR; improved order management, stock tracking, and invoicing\nworkflows\nBusiness Process Optimization:Built tailored modules enabling better visibility on\nsales and inventory data for operational decision-making\nBI Reporting:Built QWeb-based dashboards and automated reports surfacing key\nretail KPIs (sales performance, inventory turnover, margin tracking)\nBackend Logic & Automation:Extended Python models with custom business\nrules, computed fields, and automated stock/order actions\nAgile Delivery:Contributed within a Scrum team — sprint planning, stand-ups,\nretrospectives — ensuring iterative delivery aligned to business priorities –stack:\nDec 2019 – Nov 2020\nIntern Data Scientist — Applied Recommender Systems\nUX Lab Bolzano, Italy\nHotel Recommendation:Engineered features from user ratings, reviews, and sentiment to build personalized hotel recommendation models, integrating sentiment\nanalysis into the ranking signal to improve guest-property matching\nSession-Based Personalization:Built models capturing session-level user interactions and temporal patterns to improve recommendation relevance and catalog\ncoverage in real time\nLarge-Scale Movie Recommendation:Built and deployed large-scale movie recommendation models, improving product discovery while balancing conversion, customer satisfaction, and long-tail inventory exposure –stack: ·\nJun 2016 – Nov 2020\nData Scientist (PhD Researcher) — Recommendation Systems\nLABGED Annaba, Algeria\nBuilt and tuned recommendation algorithms using optimization techniques to jointly\nimprove relevance, diversity, novelty, and catalog coverage, evaluated across client\nsegments to align technical performance with business impact.\nArchitected and developed AI prototypes, conducted literature reviews, and evaluated open-source foundation models through experimentation on structured, semistructured, and unstructured data, including tabular, graph, time-series, text, image,\nand multimodal data. — stack:",
+    "keywords": [
+      "CV",
+      "experience",
+      "LIPADE",
+      "LITAN",
+      "Nechma Technology",
+      "UX Lab",
+      "LABGED",
+      "Paris",
+      "Bejaia",
+      "Bolzano",
+      "Annaba"
+    ],
+    "url": ""
+  },
+  {
+    "id": "cv-education",
+    "category": "cv",
+    "title": "CV — Education (Ph.D. in Computer Science, Badji Mokhtar University)",
+    "text": "Ph.D. in Computer Science\nBadji Mokhtar University\nJan 2016 – Jun 2021 Annaba, Algeria\nDissertation:“Novelty and Diversity in Collaborative Filtering\nRecommendation Approaches” —\ndirectly applicable to retail product\ndiscovery, catalog diversification,\nand long-tail sales optimization\nBuilt multi-objective optimization\nmodels for e-commerce recommendation systems;+15% product\ndiscoverywhile maintaining purchase intent accuracy — direct\nimplications for retail CVR & catalog coverage\nApplications: in-store & online\npersonalization, cross-selling &\nupselling, seasonal demand, basket\ncompletion\n6 published papers, 50+ citations\n— methods later applied in industry recommendation and personalization projects",
+    "keywords": [
+      "CV",
+      "education",
+      "PhD",
+      "Ph.D.",
+      "Badji Mokhtar University",
+      "Annaba",
+      "dissertation",
+      "collaborative filtering",
+      "2016",
+      "2021"
+    ],
+    "url": ""
+  },
+  {
+    "id": "cv-projects-and-additional",
+    "category": "cv",
+    "title": "CV — Key Retail Projects, Peer Reviewing & Additional Information",
+    "text": "github.com/8-chems kaggle.com/bchems(80+ notebooks)8-chems.blogspot.com\nBenchmarked GRU4Rec, SASRec, BERT4Rec and built RNN/Transformer pipelinesSession-Based & Sequential RecommendersPython·PyTorch·TF Recommenders\nfor next-item prediction (HR@K, NDCG, diversity, novelty)\nProduct Recommendation Engine Python·LightGBM·FastAPI·Docker\nShipped end-to-end retail recommender combining collaborative filtering & transformers; tuned for conversion and long-tail coverage\nSegmentation, Churn & Basket Analysis Python·XGBoost·SHAP·Apriori\nBuilt RFM/ML segmentation, SHAP-explainable churn prediction, and associationrule mining for cross-sell and retention strategy\nForecasting & Inventory Analytics Python·Prophet·LSTM·Scikit-learn\nSKU-level demand forecasting with promo/seasonality signals; stock-out risk, replenishment, and price elasticity models\nEvershop — Full-Stack E-commerce Platform NodeJS·GitHub\nFull-stack retail platform build as architecture reference for data pipeline integration\ne Series ModelingClient SegmentationSentiment AnalysisOptimizationCoverageDiversityNoveltyQWEBAgile\n\nKaggle:80+ notebooks — RecSys, retail forecasting, segmentation, NLPkaggle.com/bchems\nBlog:20+ technical posts, 2K+\nmonthly readers.\nInvited Peer Reviewer:RecSys,\nECAI, TheWebConf, ACM UMAP\n— recognized expertise in recommendation systems\nFrench(Fluent)English(Professional)Arabic(Native)\nHobbies:Jogging•Cycling•\nPhotography\nRecommendation SystemsRecommendation SystemsCollaborative FilteringTim\nSession-Based RecommendationConfluenceRelevanceXMLNLPGitJSBI",
+    "keywords": [
+      "CV",
+      "projects",
+      "Kaggle",
+      "RecSys",
+      "ECAI",
+      "TheWebConf",
+      "ACM UMAP",
+      "peer reviewer",
+      "GRU4Rec",
+      "SASRec",
+      "BERT4Rec",
+      "XGBoost",
+      "SHAP",
+      "Prophet"
+    ],
+    "url": "https://www.kaggle.com/bchems"
+  }
+]
