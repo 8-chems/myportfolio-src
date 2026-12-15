@@ -1,5 +1,53 @@
 [
   {
+    "title": "Hugegraph Local Lab",
+    "institute": "GitHub",
+    "year": "2026",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "description": "A Python project hosted on GitHub.",
+    "detailedDescription": "# hugegraph-local-lab\n## Overview\nNo description provided\n\n## Repository Details\n- Language: Python\n- Stars: 0\n- Forks: 0\n- Created: 2026-12-13\n- Last Updated: 2026-12-13\n\n## Technologies Used\nPython",
+    "category": "GitHub",
+    "type": "Development",
+    "status": "Done",
+    "tags": [
+      "Python"
+    ],
+    "link": "https://github.com/8-chems/hugegraph-local-lab"
+  },
+  {
+    "title": "Retail Mas Poc",
+    "institute": "GitHub",
+    "year": "2026",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "description": "A Python project hosted on GitHub.",
+    "detailedDescription": "# retail-mas-poc\n## Overview\nNo description provided\n\n## Repository Details\n- Language: Python\n- Stars: 0\n- Forks: 0\n- Created: 2026-12-13\n- Last Updated: 2026-12-13\n\n## Technologies Used\nPython",
+    "category": "GitHub",
+    "type": "Development",
+    "status": "Done",
+    "tags": [
+      "Python"
+    ],
+    "link": "https://github.com/8-chems/retail-mas-poc"
+  },
+  {
+    "title": "Portfolio Chatbot",
+    "institute": "GitHub",
+    "year": "2026",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-10",
+    "description": "A JavaScript project hosted on GitHub.",
+    "detailedDescription": "# portfolio-chatbot\n## Overview\nNo description provided\n\n## Repository Details\n- Language: JavaScript\n- Stars: 0\n- Forks: 0\n- Created: 2026-12-09\n- Last Updated: 2026-12-10\n\n## Technologies Used\nJavaScript",
+    "category": "GitHub",
+    "type": "Development",
+    "status": "Done",
+    "tags": [
+      "JavaScript"
+    ],
+    "link": "https://github.com/8-chems/portfolio-chatbot"
+  },
+  {
     "title": "Cloudshop Aws",
     "institute": "GitHub",
     "year": "2026",
@@ -36,9 +84,9 @@
     "institute": "GitHub",
     "year": "2025",
     "date": "2025-07-30",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-10",
     "description": "A Python project hosted on GitHub.",
-    "detailedDescription": "# myportfolio-src\n## Overview\nNo description provided\n\n## Repository Details\n- Language: Python\n- Stars: 0\n- Forks: 0\n- Created: 2025-07-30\n- Last Updated: 2026-12-03\n\n## Technologies Used\nPython",
+    "detailedDescription": "# myportfolio-src\n## Overview\nNo description provided\n\n## Repository Details\n- Language: Python\n- Stars: 0\n- Forks: 0\n- Created: 2025-07-30\n- Last Updated: 2026-12-10\n\n## Technologies Used\nPython",
     "category": "GitHub",
     "type": "Development",
     "status": "Done",
@@ -1239,9 +1287,9 @@
     "institute": "GitHub",
     "year": "2021",
     "date": "2021-06-26",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-09",
     "description": "A HTML project hosted on GitHub.",
-    "detailedDescription": "# 8-chems.github.io\n## Overview\nNo description provided\n\n## Repository Details\n- Language: HTML\n- Stars: 0\n- Forks: 1\n- Created: 2021-06-26\n- Last Updated: 2026-12-03\n\n## Technologies Used\nHTML",
+    "detailedDescription": "# 8-chems.github.io\n## Overview\nNo description provided\n\n## Repository Details\n- Language: HTML\n- Stars: 0\n- Forks: 1\n- Created: 2021-06-26\n- Last Updated: 2026-12-09\n\n## Technologies Used\nHTML",
     "category": "GitHub",
     "type": "Development",
     "status": "Done",
@@ -1919,6 +1967,23 @@
       "JavaScript"
     ],
     "link": "https://github.com/8-chems/svd-predict-movie-ratings"
+  },
+  {
+    "title": "Multi-agent factory scheduling",
+    "institute": "Kaggle",
+    "year": "N/A",
+    "date": "N/A",
+    "lastUpdated": "N/A",
+    "description": "A Kaggle data science notebook (Multi-agent factory scheduling) exploring machine learning and data analysis workflows.",
+    "detailedDescription": "# Multi-agent factory scheduling\n## Overview\nA Kaggle notebook exploring data science and machine learning techniques.\n\n## Details\n- Language: \n- Total Views: 0\n- Total Votes: 0\n- Last Run: N/A\n\n## Technologies Used\nJupyter Notebook",
+    "category": "Kaggle",
+    "type": "Data Science",
+    "status": "Done",
+    "tags": [
+      "Kaggle",
+      "Data Science"
+    ],
+    "link": "https://www.kaggle.com/code/bchems/multi-agent-factory-scheduling"
   },
   {
     "title": "Probabilistic retail demand forecasting: compariso",
