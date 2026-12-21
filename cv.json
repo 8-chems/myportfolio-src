@@ -1,0 +1,50 @@
+{
+  "name": "Chemseddine Berbague",
+  "headline": "PhD in Computer Science & Senior Data Scientist / AI & MLOps Engineer",
+  "location": "France (EU)",
+  "euBased": true,
+  "dataProtectionCertificate": true,
+  "availabilityHours": 30,
+  "hourlyRate": 85,
+  "currency": "EUR",
+  "languages": ["French", "Arabic", "English"],
+  "skills": [
+    { "name": "Python", "level": "expert", "yearsUsed": 8 },
+    { "name": "SQL", "level": "expert", "yearsUsed": 8 },
+    { "name": "Machine Learning", "level": "expert", "yearsUsed": 7 },
+    { "name": "XGBoost", "level": "expert", "yearsUsed": 6 },
+    { "name": "LightGBM", "level": "proficient", "yearsUsed": 5 },
+    { "name": "Prophet", "level": "expert", "yearsUsed": 6 },
+    { "name": "Time Series Forecasting", "level": "expert", "yearsUsed": 6 },
+    { "name": "PyTorch", "level": "proficient", "yearsUsed": 5 },
+    { "name": "RAG", "level": "expert", "yearsUsed": 3 },
+    { "name": "LangGraph", "level": "proficient", "yearsUsed": 2 },
+    { "name": "FastAPI", "level": "proficient", "yearsUsed": 4 },
+    { "name": "Docker", "level": "proficient", "yearsUsed": 5 },
+    { "name": "AWS", "level": "proficient", "yearsUsed": 4 },
+    { "name": "PostgreSQL", "level": "proficient", "yearsUsed": 6 },
+    { "name": "GDPR", "level": "proficient", "yearsUsed": 4 },
+    { "name": "Model validation", "level": "expert", "yearsUsed": 6 },
+    { "name": "Technical writing", "level": "proficient", "yearsUsed": 6 }
+  ],
+  "projects": [
+    {
+      "title": "Retail Demand Forecast",
+      "domain": "Retail",
+      "year": 2025,
+      "rating": 4.8,
+      "onTime": true,
+      "skills": ["Prophet", "pandas", "FastAPI", "Docker"],
+      "summary": "Audited SAP sales data, built explainable Prophet demand forecasts, evaluated on held-out weeks, deployed FastAPI service in Docker."
+    },
+    {
+      "title": "Enterprise HR/Legal RAG Assistant",
+      "domain": "Enterprise HR / Legal",
+      "year": 2024,
+      "rating": 4.7,
+      "onTime": true,
+      "skills": ["RAG", "PostgreSQL", "pgvector", "GDPR"],
+      "summary": "Hybrid retrieval assistant with mandatory source citations, PII masking, and automated faithfulness evaluation."
+    }
+  ]
+}
