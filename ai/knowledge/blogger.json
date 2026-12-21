@@ -1,5 +1,379 @@
 [
   {
+    "id": "blogger-6716580702431335846-part-1",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 1/34)",
+    "text": "Blog article | Published: 2026-12-17\nEvery marketer asks the same question: what should we show this person, now? A recommender system is a machine for answering it, millions of times a day.\n\nMeet Sara. On Monday she reads two reviews of running shoes. On Wednesday she adds a pair to her basket and leaves. On Friday she searches for “GPS watch”. She never filled in a survey, yet she has told the shop a lot. Marketing has to hear it, interpret it and act on it without becoming annoying. This article follows Sara through that chain.\n\nThis is the story of thirteen weeks in which a marketer, Marc, and a data scientist, Lina, try to serve customers like Sara better. It has two protagonists of its own: marketing, which decides what is worth offering and why, and the recommender system, which decides what each person sees.\n\n1. Monday morning, week 1\n\nWeek 1 begins with coffee and an uncomfortable chart. Marc has spent more on campaigns, yet customers are not coming back.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-2",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 2/34)",
+    "text": "Blog article | Published: 2026-12-17\nPicture a mid-size online sports retailer. The marketing manager opens the meeting: “Traffic is up, sales are flat, and discounts are eating our margin.” The data scientist does not answer with an algorithm. She asks: which customers, at which moment, and which number should move?\n\nThat translation is the real work. “Grow sales” becomes “raise repeat purchases among first-time buyers within 60 days, without extra discounting.” Now there is an audience, a behaviour, a deadline and a limit.\n\n2. Two crafts, one loop\n\nOn Tuesday, Lina draws a circle on the whiteboard. Marc’s campaigns sit on one side of it and her models on the other, and neither works alone.\n\nTraditional campaigns start with a product and look for an audience. A recommender starts with a person and looks for a product. Online marketing needs both, joined in a loop: behaviour reveals preferences, preferences drive ranking, ranking becomes a marketing action, and the reaction becomes new behaviour.\n\n1. Behaviourclicks, baskets, searches2. Preference modelwhat does Sara value?3. Rankingwhich items come first?4. Marketing actionpage, email, offer",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-3",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 3/34)",
+    "text": "Blog article | Published: 2026-12-17\nEach turn of the loop gives the model new evidence, and gives marketing a new chance to be relevant.\n\nHow we got here\n\nThe loop is not new. In 1992 the Tapestry system introduced the term “collaborative filtering”, and in 1994 GroupLens applied it to news articles. By 2003 Amazon had described item-to-item recommendation at shop scale. The Netflix Prize of 2006–2009 popularised matrix factorization. By 2016 YouTube had published its deep learning pipeline, and in the 2020s language models began letting customers state needs in ordinary words. Each step used richer evidence to answer the same marketing question.\n\n3. Positioning the recommender on the marketing map\n\nBefore going further, Marc unfolds his own map. It has eight territories, and Lina’s system does not rule all of them.\n\nSupporting: research, strategy, brandStrong: advertising, measurementCentral: CRM, experimentationand on-site or email personalization\n\nA judgement about how directly a recommender acts in each area, not about which area matters most.\n\nThe order below is Marc’s: understand the market, reach people, measure, keep them, then set direction and check the evidence.\n\nWhat this article covers",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-4",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 4/34)",
+    "text": "Blog article | Published: 2026-12-17\nEight territories are too many for one story. This one follows retention and repeat purchase, so it goes deep on CRM and experimentation, touches digital channels and measurement, and only sketches the rest.\n\nMarket researchBrieflyDigital marketingIn partAdvertisingBrieflyMeasurementIn partCRMIn depthStrategyBrieflyExperimentationIn depthBrand analyticsBriefly\n\nMarket Research and Consumer Insights\n\nBefore Marc chooses whom to serve, he studies segmentation, target audiences, consumer behaviour, needs and preferences, market trends, brand perception and awareness, competitors, share of voice and market share.\n\nClicks andbasketsPatterns andsegmentsQuestions forresearch\n\nThe recommender’s interaction data shows rising interests, products bought together and segments that behave alike. But it only sees people already in the shop. Surveys, interviews and market data are still needed to learn about everyone else, so share of voice and market share cannot come from these logs.\n\nCovered briefly: segments in chapter 9. Surveys and market share are left out.\n\nDigital Marketing",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-5",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 5/34)",
+    "text": "Blog article | Published: 2026-12-17\nSearch engine marketing and optimization, social media, display, programmatic, affiliate, influencer marketing, email and lead generation bring people to the door.\n\nSearch, social,ads, emailRecommender onarrivalRelevant pageor message\n\nThe recommender takes over on arrival: it shapes the landing page and the email content. The channel can also be a clue, since someone arriving from a trail-running search has already stated an intent. In return, poor traffic cannot be rescued by good ranking.\n\nCovered in part: email and on-site experience in chapters 9 and 10. SEO, SEM and affiliate work are only named here.\n\nAdvertising and Campaign Management\n\nThis covers campaign planning, audience and media buying, targeting, optimization, reach, frequency, impressions, clicks and conversion tracking.\n\nAudience andbudgetProduct choicein the adImpressions andconversions\n\nDynamic product ads use recommendation models to choose which items fill the creative. Frequency limits matter as much as relevance: the fifth advert for shoes Sara already bought wastes money and patience. Every impression should be logged, clicked or not.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-6",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 6/34)",
+    "text": "Blog article | Published: 2026-12-17\nCovered briefly: the campaign brief in chapter 14. Media buying, reach and frequency are left out.\n\nMarketing Measurement and Attribution\n\nMarc answers for marketing KPIs, ROI, return on ad spend (ROAS, attributed revenue divided by ad spend), customer acquisition cost (CAC, acquisition spend divided by new customers), conversion rate and media effectiveness.\n\nSpend andexposuresTest againsta holdoutAdded marginand ROI\n\nA click on a recommendation is not proof of a sale caused. Multi-touch attribution shares credit among touchpoints, marketing mix modeling estimates channel effects from aggregated data over time, and incrementality tests measure what would not otherwise have happened. In our sample case, €8,400 extra margin against €3,000 cost is a 180% return on the net gain, provided the lift is measured and not merely attributed.\n\nCovered in part: uplift, testing and ROI in chapters 9, 11 and 12. Attribution and mix modeling are only introduced here.\n\nCRM and Relationship Marketing\n\nCustomer relationship management spans lead scoring and nurturing, engagement, email personalization, the customer lifecycle, retention, loyalty programs and marketing automation.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-7",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 7/34)",
+    "text": "Blog article | Published: 2026-12-17\nCustomerhistoryWho, whatand whenLoyalty andretention\n\nThis is the recommender’s natural home. Lead or churn scores say whom to contact and how urgently; the recommender says what to put in the message; automation decides when it is sent. Loyalty data, used with consent, gives the model memory and gives Sara a reason to stay.\n\nCovered in depth: preferences, moments and campaigns in chapters 7 to 10. Lead scoring is only named here.\n\nMarketing Strategy and Planning\n\nStrategy sets objectives, go-to-market plans, brand, product and competitive positioning, market penetration and development, acquisition and budget allocation.\n\nBusinessgoalsRanking rulesand limitsWhat customerssee\n\nThe recommender does not choose the strategy, it carries it out. Market penetration may favour repeat purchases; market development may give room to a new category. A premium brand may limit discount-led suggestions. These choices become ranking rules and objectives.\n\nCovered briefly: goals and guardrails in chapters 1 and 14. Go-to-market and positioning are left out.\n\nMarketing Experimentation",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-8",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 8/34)",
+    "text": "Blog article | Published: 2026-12-17\nA/B and multivariate tests, experimental design, hypothesis testing, causal inference, uplift modeling, campaign incrementality and statistical significance form the discipline of proof.\n\nA hypothesisto checkRandom groupsA and BScale, adjustor stop\n\nThis is where Marc and Lina settle disagreements. Recommenders can be tested on many variants, but each extra variant needs more traffic. A result can be statistically significant and still too small to pay for itself.\n\nCovered in depth: metrics and A/B testing in chapter 11. Multivariate testing is only named here.\n\nBrand and Social Media Analytics\n\nTeams follow brand awareness, sentiment, social listening, share of voice, reputation, engagement, influencer performance and opinions mined from text.\n\nReviews andcommentsSentimentsignalsSaferpromotion\n\nReviews and comments can enrich product descriptions and warn when a promoted item disappoints. Sentiment can inform ranking, with care, since loud opinions are not all customers. Here the link is real but indirect.\n\nCovered briefly: this section only. Social listening and awareness studies are left out.\n\nThe competency matrix",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-9",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 9/34)",
+    "text": "Blog article | Published: 2026-12-17\nMarc and Lina condense the walk into one page. It doubles as a skills checklist for a marketing data scientist.\n\nDomainImportant conceptsRecommender’s contributionRole\n\nMarket ResearchSegmentation, consumer insights, market shareBehaviour signals from existing customersSupporting\n\nDigital MarketingSEO, SEM, social, displayPersonal landing pages and emailCentral on owned channels\n\nAdvertisingCampaigns, targeting, media planningChoosing products in adsStrong\n\nMeasurementROI, ROAS, attribution, MMMProving added valueStrong\n\nCRMLead scoring, nurturing, engagement, automationChoosing what each person receivesCentral\n\nStrategyPositioning, acquisition, go-to-marketTurning goals into ranking rulesSupporting\n\nExperimentationA/B testing, causal inference, upliftDeciding what to scaleCentral\n\nBrand AnalyticsSentiment, awareness, social listeningReviews and reputation signalsSupporting\n\nStart where the role is central, where results can be tested directly. Then use what you learn there to inform the wider map.\n\n4. Who else does this?\n\nMarc wants reassurance before spending money. Over lunch they look beyond sport.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-10",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 10/34)",
+    "text": "Blog article | Published: 2026-12-17\nThe sports retailer is one case. The same logic travels, but what counts as a good suggestion changes with the business.\n\nDomainWhat is recommendedData that mattersLead KPIWatch out for\n\nRetail and e-commerceProducts, bundlesBaskets, views, stock, returnsMargin per visitorReturns\n\nGroceryBasket refills, substitutesLoyalty card history, seasonalityBasket size, visit frequencyStale or unsuitable substitutes\n\nStreaming and mediaFilms, music, articlesWatch or read time, skipsRetentionClickbait\n\nBanking and insuranceNext best product or adviceTransactions, life stage, consentProduct uptake, churnFairness, regulation\n\nTravelDestinations, hotels, extrasSearches, dates, party sizeBooking conversionIntent that changes per trip\n\nFood deliveryRestaurants, dishesLocation, time, delivery estimateOrder frequencySupply and delivery capacity\n\nB2B softwareFeatures, training, upgradesProduct usage, account sizeActivation, expansion revenueFew accounts, long sales cycles\n\nCompare the last two columns. A streaming service wants people to stay, so a catchy but disappointing title hurts. A bank must be able to justify why a product was offered, which limits what a model may use.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-11",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 11/34)",
+    "text": "Blog article | Published: 2026-12-17\n5. Listening before speaking\n\nBy week 2 the question is no longer what to send, but what the shop has actually heard.\n\nIn the first fortnight the data scientist checks whether the evidence exists. Each source answers one marketing question and tends to fail in its own way.\n\nSourceExamplesMarketing questionTypical problem\n\nCustomer and CRMAccount, loyalty, consentWho may we contact?Duplicate identities\n\nBehaviour eventsViews, searches, basketsWhat do they want now?Missing or bot traffic\n\nTransactionsOrders, returns, discountsWhat did they value?Returns not linked\n\nProduct catalogueCategory, price, stock, marginWhat can we offer?Poor attributes\n\nCampaign logsSends, exposures, clicksWhat did we already show?Exposures not recorded\n\nFix these failures before modelling. If returns are not linked to orders, the system may proudly recommend the shoes everyone sends back.\n\nLog what was shown, not only what was clicked. Without exposures, we cannot tell rejection from invisibility. Join everything through one customer identifier, and use personal data only for purposes the customer has been told about and, where required, has agreed to.\n\n6. Weeks 5–6: the shop window shrinks",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-12",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 12/34)",
+    "text": "Blog article | Published: 2026-12-17\nLina’s first release is deliberately modest: a “popular now” block. Sales tick along and Marc is pleased, until he opens the stock report. The same ten products fill almost every screen. The trail shoes he negotiated in autumn, the new yoga range and hundreds of accessories are practically invisible.\n\nNothing is broken. The block does what it was asked to do: show what sells. But what is shown sells more, becomes more popular and is shown again. For the data scientist this is popularity bias. For the marketer it is money asleep in the warehouse, a brand that looks narrower than it is and a customer who has no reason to browse.\n\nSo they ask a new question. Not only “did Sara click?” but “what did our shop window let her discover?”\n\n7. Weeks 7–9: learning what Sara likes\n\nThe answer starts with treating Sara as more than one click on a bestseller.\n\nPreferences are hidden. We only observe their traces, and the traces are uneven. The team turns those traces into a ranked shop window in four steps.\n\n1. Read signalsclicks, baskets2. Weigh themhow much to trust3. Learn traitshidden taste map4. Rankwho comes first",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-13",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 13/34)",
+    "text": "Blog article | Published: 2026-12-17\nSteps 1 and 2 decide what the model believes. Step 3 finds patterns. Step 4 is what Sara sees.\n\nStep 1: read the traces\n\nBefore any model, the team lists what Sara actually leaves behind. The signals below run roughly from stated opinion to silence.\n\nSignalWhat it suggestsTrap\n\nRating or reviewExplicit opinionRare, and often extreme\n\nPurchaseStrong interestMay be a gift\n\nAdd to basketIntentPrice may block it\n\nClick or viewCuriosityNoisy\n\nNo interactionUnknownNot the same as dislike\n\nThe strongest signals are also the rarest. That tension shapes everything that follows.\n\nRating or reviewrare\nPurchaseoccasional\nAdd to basketfairly common\nClick or viewvery common\nNo interactionalmost always\nBar: weight a team might start with (illustrative). Right: how often it happens.\n\nStep 3: a map of taste\n\nA classic answer is matrix factorization. Each customer u and each product i receives a short vector of hidden traits. The predicted affinity is:\n\nr̂ui = μ + bu + bi + pu · qi",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-14",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 14/34)",
+    "text": "Blog article | Published: 2026-12-17\nHere μ is the global average, bu and bi capture generous customers and popular items, and pu · qi measures the personal match. Think of it as a map. Each person and each product is a point, and the closer their directions, the higher the match. Real models learn many traits, rarely with tidy names. Here we keep two, sport and tech, and only the match term.\n\nSport traitTech trait\n\nRunning shoes\nGPS watch\nHeadphones\nSara\nMatch score for Sara\nRunning shoes 0.74\nGPS watch 0.62\nHeadphones 0.34\n\nSara (0.8, 0.2) with running shoes (0.9, 0.1): 0.72 + 0.02 = 0.74. With the watch (0.6, 0.7): 0.48 + 0.14 = 0.62. With headphones (0.2, 0.9): 0.16 + 0.18 = 0.34.\n\nWith clicks and purchases rather than ratings, methods such as weighted implicit-feedback factorization treat repeated actions as higher confidence, while Bayesian Personalized Ranking (BPR) learns that an item Sara chose should rank above one she did not.\n\nStep 2: when silence is not a “no”",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-15",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 15/34)",
+    "text": "Blog article | Published: 2026-12-17\nSara has never clicked on a tent. Does she dislike camping, or has she simply never seen one? This is the central difficulty of implicit feedback: we see what people did, rarely what they rejected. The weighted factorization of Hu, Koren and Volinsky separates two ideas. The preference is whether an interaction happened (1 or 0). The confidence is how much we trust that observation:\n\ncui = 1 + α · rui\n\nHere rui counts the interactions and α controls how quickly repetition builds trust. With α = 2, three views of a shoe give a confidence of 7, while an untouched tent keeps a confidence of 1. The model treats the tent as a weak negative, not a firm one.\n\nα, how fast repetition builds trust: 2\n\nConfidence grows with each interaction. A larger α makes the model believe repeated behaviour faster. In practice α is tuned on held-out data.\n\nLearning an order instead of a score\n\nA shop window has a first place, a second and a third, so order matters more than the exact score. BPR learns from pairs: Sara chose the shoes (i) and did not choose the headphones (j), so the shoes should score higher. Training pushes up the quantity\n\nln σ( r̂ui − r̂uj )",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-16",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 16/34)",
+    "text": "Blog article | Published: 2026-12-17\nover many such pairs, with a penalty that stops the vectors growing too large. σ is the logistic function, which turns a score gap into a value between 0 and 1.\n\nScore gap: shoes minus headphones\n\nA positive gap means the model already ranks the chosen item higher. Training keeps pushing the gap up, with diminishing returns once σ is close to 1.\n\nPreferences move\n\nTaste is not fixed. Sara trains for a race in spring and buys a desk lamp in November. A good model distinguishes long-term taste (she likes sport) from short-term intent (tonight she is furnishing a study). Recent events can be given more weight, and sequence-aware models read the order of actions to predict the next one.\n\nRecency weight rises towards today\n\nLong-term taste: sportShort-term: lamp, desk\nSpringSummerNov\n\nBlue: sport purchases. Amber: the November study. Both matter, but for different jobs.\n\nFor marketing this is a question of timing: an offer for running shoes is useful before the race and tiresome the week after she bought them.\n\nTry it: change the taste, change the shop window\n\nSara’s taste: from sport (left) to tech (right)\n\nAlso weigh by the shop’s margin",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-17",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 17/34)",
+    "text": "Blog article | Published: 2026-12-17\nToy data. Tick the box to see business goals reorder what preference alone would show.\n\nThat checkbox is where data science meets marketing strategy. A ranking is never only a prediction. It is a choice between what the customer wants, what the business earns and what keeps trust intact.\n\n8. Beyond relevance: coverage, diversity, novelty and satisfaction\n\nThree weeks later the personal model is ready, and offline it finds Sara’s next purchase far better than the popular list. Lina could stop there. Instead she shows Marc her first result: five pairs of running shoes, all excellent matches, all nearly identical. “Would you walk into a shop like that?” he asks. Relevance is necessary, but it is not the whole experience. Four more lenses complete the picture, each one tied to a marketing question.\n\nCoverage: how much of the shop is alive?\n\nCatalogue coverage is the share of products recommended to at least one customer during a period.\n\ncoverage = distinct items recommended ÷ items in catalogue\n\nIn a catalogue of 1,000 products, showing the same 10 to everyone gives 1% coverage. If personal lists together reach 300 products, coverage is 30%. Try it on a small shop of 100 products.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-18",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 18/34)",
+    "text": "Blog article | Published: 2026-12-17\nSame top 10 for everyone Personal lists Personal plus exploration\n\nEach tile is a product. Green tiles are shown to at least one customer. The impression shares are invented for illustration.\n\nCoverage alone can flatter: a product shown once counts as much as one shown a million times. So Lina also checks how concentrated exposure is, for instance the share of impressions taken by the top 10 products, or a Gini coefficient. User coverage asks the matching question about people: what share of customers can receive a personal list at all? For Marc, coverage is the question “is our stock getting a chance?”\n\nDiversity: is there a real choice?\n\nDiversity looks inside one list. A common measure is the average difference between every pair of items in it. Here a pair counts as 1 if the two items are in different categories and 0 if not.\n\nNear-duplicates\n\nRoadTrailRacingDaily0.00\nSome variety\n\nShoesShoesSocksSocks0.67\nReal choice\n\nShoesSocksWatchJacket1.00\n\nFour items make six pairs. Two shoes and two socks leave four pairs that differ: 4 ÷ 6 = 0.67.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-19",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 19/34)",
+    "text": "Blog article | Published: 2026-12-17\nMarketing feels this as cross-selling: a varied list opens doors to other categories. Too much variety, though, and Sara wonders whether the shop understood her at all.\n\nNovelty and serendipity: did she discover something?\n\nNovelty rewards items that few people already know. If p is the share of customers who have interacted with an item:\n\nnovelty = average of −log2 p(i)\n\nBestseller, 50% know it1.0\nTrail shoes, 10%3.3\nFoam roller, 1%6.6\n\nThe rarer the item, the higher its novelty score.\n\nSerendipity is stricter: the item must be unexpected and welcome. Novelty alone is not enough.\n\nExpectedUnexpected\nWelcomeUnwelcome\n\nObvious hitsocks with her shoesSerendipitya foam roller she lovesBoring repeatthe shoes she just boughtRandom noisea snorkel nobody wanted\n\nSatisfaction: was she glad afterwards?\n\nNo formula on a list can answer this. The team listens for it: return visits, repeat purchases, returns, “not interested” clicks, unsubscribes and a short survey. A click is a moment of curiosity. Satisfaction is what remains once the parcel is opened.\n\nClickcuriosityPurchaseintentParcel keptno returnComes backrepeat visit\nclick-throughconversionreturn raterepeat rate",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-20",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 20/34)",
+    "text": "Blog article | Published: 2026-12-17\nClicks and sales appear in minutes. The signals that show satisfaction take weeks.\n\nTry the trade-off\n\nMarc asks what more variety would cost. Lina hands him a slider. It builds a list of four, one item at a time, balancing each item’s relevance against whether it adds a new category, an idea close to Maximal Marginal Relevance.\n\nRelevance only (left) to variety first (right)\n\nInvented products and scores.\n\nMove it slowly. A little variety swaps a near-duplicate for something useful at a small cost in predicted relevance. That is the zone worth testing. There is no universally right setting: a customer replacing worn shoes wants focus, while a curious browser welcomes surprise.\n\nMetricQuestion for LinaQuestion for Marc\n\nRelevance (Precision, NDCG)Did we rank well?Will she act?\n\nCoverageHow much catalogue is used?Is stock getting a chance?\n\nDiversityAre items different?Are we opening categories?\n\nNovelty, serendipityIs it beyond the obvious?Is there a reason to return?\n\nSatisfactionWhat happens afterwards?Does she trust us?",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-21",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 21/34)",
+    "text": "Blog article | Published: 2026-12-17\nThe table is their shared scorecard. They agree to improve coverage and diversity only while relevance, margin and satisfaction stay within limits set before the test.\n\n9. Choosing the moment\n\nBy week 9 the list is better. Marc now takes the lead: the right product at the wrong time is still the wrong offer.\n\nThe same person needs different help at different points of the journey.\n\nTiming changes the right answer. Here is Sara’s path in order, from first curiosity to after the parcel arrives.\n\nMomentSara is thinkingUseful recommendationMarketing goal\n\nDiscoveryWhat is out there?Popular and varied itemsAwareness\n\nConsiderationWhich one suits me?Alternatives and comparisonsConversion\n\nPurchaseWhat else do I need?Compatible accessoriesBasket value\n\nAfter purchaseHow do I enjoy it?Care tips, then later replacementLoyalty\n\nShowing accessories during discovery is premature, and showing the same shoes after purchase is wasted space. The system needs to know the stage, not only the taste.\n\nSegments set the strategy, preferences pick the product\n\nRFM scores each customer on recency, frequency and monetary value, here from 1 (low) to 5 (high).\n\nCustomerRFMReadingAction",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-22",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 22/34)",
+    "text": "Blog article | Published: 2026-12-17\nSara523Recent, still occasionalHelp her find a second category\n\nTom555Loyal, high valueEarly access, not discounts\n\nLea144Formerly loyal, driftingWin-back with fresh ideas\n\nMax211One small, older orderLight, low-frequency contact\n\nSara and Tom are both recent, but Tom already buys often, so a discount would mostly give away margin. Lea’s high frequency and low recency signal a habit that is breaking, which makes her the urgent case.\n\nThe first visit\n\nFor a stranger, the model has almost nothing. The shop can use the landing page, the search query, the season and local stock, then update within the session as clicks arrive. A short, optional question such as “What are you training for?” can help, provided the answer visibly improves what follows. New products face the mirror problem: describe them well and give them measured exposure, or they never collect the data they need.\n\nWho should receive the email?\n\nA propensity model finds people likely to buy. An uplift model looks for people whose behaviour the message is likely to change. With an illustrative €30 margin:\n\nCustomerBuys with emailBuys withoutUpliftExtra margin per email\n\nSara12%5%+7 points€2.10\n\nTom42%40%+2 points€0.60",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-23",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 23/34)",
+    "text": "Blog article | Published: 2026-12-17\nLea1%1%0€0.00\n\nMax3%6%−3 points−€0.90\n\nExtra margin is uplift multiplied by €30: for Sara, 0.07 × 30 = €2.10. A negative value means the message did harm, for instance by irritating someone who would otherwise have bought.\n\nTom is the most likely buyer, yet Sara is the better target. Max is better left alone. These probabilities are estimates, learned from randomised campaigns, and before sending you would also subtract the cost of contact and any discount.\n\n10. Week 10: the campaign goes out\n\nThe preparation finally reaches Sara’s inbox and homepage.\n\nA week later, the same preference model can feed very different campaigns.\n\nEach row below is a different campaign built on the same estimate of Sara’s taste. Follow a row from left to right: the action, what she experiences, the technique and the number that judges it.\n\nLeverWhat Sara seesMethodKPI\n\nPersonalizationA homepage led by running gearFactorization, sequence modelsClick-through rate\n\nCross-sellingSocks with her shoesCo-purchase, item-to-itemBasket size\n\nUpsellingA better GPS watchAttribute-aware rankingAverage order value\n\nEmail and offersA reminder about the basketPropensity and uplift modelsIncremental conversion",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-24",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 24/34)",
+    "text": "Blog article | Published: 2026-12-17\nRetentionNew ideas when visits slowChurn model plus recommenderRetention, lifetime value\n\nThe point is that one model serves several teams, but each needs its own success measure. A reminder email judged only on clicks could look successful while adding no sales.\n\nSegmentation still matters. RFM analysis (recency, frequency, monetary value) or K-means tells us that Sara is a recent, occasional buyer, which helps set budget and tone. The recommender then decides which products suit her within that segment. New visitors have no history, the cold-start problem, so content features, context and popularity carry the first recommendations. Hybrid systems blend these with collaborative signals as evidence accumulates.\n\n11. Weeks 10–12: the honest test\n\nEarly numbers look good, and Marc wants to celebrate. Lina asks him to wait.\n\nSuppose Sara buys the shoes after seeing them in an email. Success? Perhaps she would have bought them anyway. Offline metrics such as Precision@K, Recall@K and NDCG@K tell us whether the ranking matches past behaviour. They cannot tell us what the recommendation changed. An A/B test can.\n\nA: current systemB: new model",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-25",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 25/34)",
+    "text": "Blog article | Published: 2026-12-17\n4.0%5.0%\nIllustration: +1 point absolute, +25% relative lift\n\nWith random assignment and enough traffic, the difference estimates what the new model adds. Watch margin, returns and unsubscribes too: more clicks can coexist with a worse business.\n\nReading a ranking metric\n\nSuppose Sara ends up choosing two items, and our top three places them first and third. Precision@3 is 2/3, because two of three shown were relevant. Recall@3 is 1, because both relevant items appeared. NDCG@3 also rewards position: each hit is discounted by log2(position + 1). We get 1 + 0.5 = 1.5, against an ideal of 1 + 0.63 = 1.63, so NDCG is about 0.92.\n\nRunning an honest experiment\n\n- Write the hypothesis and one primary metric, such as margin per visitor.\n\n- Randomise by customer, not by page view, so each person has a consistent experience.\n\n- Calculate the sample size before starting, and cover at least full weekly cycles.\n\n- Set guardrails: returns, unsubscribes, page speed.\n\n- Keep a small holdout group to measure long-term effects.\n\n12. Week 13: what was it worth?\n\nWith the test complete, they have to explain it to people who have never heard of NDCG.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-26",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 26/34)",
+    "text": "Blog article | Published: 2026-12-17\nA marketer reports revenue and margin. A data scientist tunes NDCG. A KPI tree connects the two.\n\nMonthly marginVisitorsConversionOrder valueMargin rateRanking quality\n\nBetter ranking is a hypothesis about conversion, to be proven by a test.\n\nEach level of the tree has a formula and an owner, so that a disagreement about results starts from shared definitions.\n\nKPIFormulaWho watches it\n\nClick-through rateClicks ÷ impressionsCampaign team\n\nConversion rateOrders ÷ visitsE-commerce manager\n\nAverage order valueRevenue ÷ ordersMerchandising\n\nRepeat purchase rateCustomers with 2+ orders ÷ customersCRM\n\nChurn rateCustomers lost ÷ customers at startCRM\n\nCustomer lifetime valueMargin per order × orders per year × years (simplified)Leadership\n\nCatalogue coverageItems recommended ÷ items availableData science\n\nThe first rows react within days and the later ones over months. Use the fast ones to spot problems and the slow ones to judge whether the business is better off.\n\nFrom model metric to money: the KPI chain",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-27",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 27/34)",
+    "text": "Blog article | Published: 2026-12-17\nA recommender is judged on four levels, and each level is the cause of the next. Model metrics (NDCG, coverage, diversity) are hypotheses about behaviour. Behaviour metrics (click-through, conversion, basket value) are hypotheses about revenue. Revenue is a hypothesis about margin. Finance only counts what survives the last step: incremental margin after cost.\n\n1. ModelNDCG, coverage, diversity\n\n2. BehaviourClicks, conversion, basket\n\n3. RevenueOrders × order value\n\n4. MarginRevenue × margin rate\n\n5. FinanceNet gain, ROI, payback\n\nPlay: follow one month of lift\n\nSame illustrative assumptions as the business case below: 100,000 visits, 4% conversion, €60 per order, 35% margin, 10% relative lift, €3,000 monthly running cost.\n\nThe finance reading: what the CFO will ask\n\nMarketing talks about reach and revenue. Finance talks about incremental margin, cost and time. The same recommender result must be translated, otherwise a successful test is not a funded project.\n\nFinance questionHow to answer itExample (illustrative)\n\nIs the gain real?Use incremental revenue from a holdout test, not attributed revenue from clicks+400 orders, not “1,200 orders touched by recommendations”",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-28",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 28/34)",
+    "text": "Blog article | Published: 2026-12-17\nIs it profit or only sales?Multiply by margin rate, then subtract returns and discounts€24,000 revenue × 35% = €8,400 margin\n\nWhat does it cost?Run costs (cloud, tools, people) plus one-off build costs€3,000 per month, €30,000 to build\n\nWhat is the return?ROI = (gain − cost) ÷ cost(8,400 − 3,000) ÷ 3,000 = 180%\n\nHow fast is it paid back?Payback = one-off cost ÷ monthly net gain30,000 ÷ 5,400 ≈ 5.6 months\n\nDoes it last?Track repeat purchase and lifetime value (LTV) against acquisition cost (CAC)Healthy when LTV is well above CAC\n\nHow sure are we?Report a range from the test, then budget on the low endLift of 4–14%: break-even is 3.6%, so the case holds\n\nTwo habits keep the numbers honest. First, coverage and diversity earn money only through behaviour: more catalogue exposure matters when it moves stock that was asleep, lifts margin per visitor or improves repeat purchase, so state that link before the test, not after. Second, report the guardrail costs in euros too: returns, unsubscribes and discount spend are subtracted from the gain, not listed beside it.\n\nIs it worth it? Build the business case",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-29",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 29/34)",
+    "text": "Blog article | Published: 2026-12-17\n100,000 monthly visits, 4% conversion, €60 per order, 35% margin, €3,000 monthly running cost.\n\nAssumed relative lift in conversion\n\nIllustrative assumptions, not a forecast. Replace them with your own figures and your measured lift.\n\nAt a 10% lift, orders rise from 4,000 to 4,400. That is €8,400 of extra margin, or €5,400 after running costs. Break-even needs a lift of about 3.6%.\n\n13. Before scaling up\n\nThe director says yes, with a warning: winning once is not the same as staying healthy.\n\nEven a test that wins can create problems later, so the team reviews these risks before scaling.\n\nRiskWhat happensA sensible response\n\nPopularity biasBestsellers crowd out the restTrack coverage, add diversity\n\nFeedback loopThe model learns from what it chose to showReserve some exploration\n\nSparse or poor dataWeak or odd suggestionsClean events, hybrid models\n\nPrivacy and intrusionCustomers feel watchedConsent, clear controls, data minimisation\n\nScaleSlow pagesRetrieve candidates first, then rank\n\nThe first two are easy to miss because short-term metrics may still look healthy. Watch what customers never get shown, not only what they click.\n\n14. Looking back over thirteen weeks",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-30",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 30/34)",
+    "text": "Blog article | Published: 2026-12-17\nMarc pins the timeline to the wall so the next team can follow it.\n\nNow the pieces come together in time. Read down for the sequence and across to see what each person does in the same weeks.\n\nWeeksMarketerData scientistGate to pass\n\n1–2Choose one goal and audienceAudit events and identifiersGoal, KPI and owner agreed\n\n3–4Define offers and contact limitsFix tracking, record exposuresEvents match order records\n\n5–6Launch “popular” and “bought together”Measure the baselineBaseline stable\n\n7–9Write rules for stock, brand, frequencyTrain and check offline on later dataBeats the baseline\n\n10–12Run the campaign with a holdoutRun the A/B testMargin up, guardrails safe\n\n13Decide: scale, adjust or stopReport uplift and uncertaintyWritten decision\n\nThe gates matter more than the dates. If tracking does not match order records in week four, the team repairs it rather than training a model on faulty evidence.\n\nA one-page campaign brief\n\nBefore anything is sent, both sides agree on a single page.\n\nQuestionExample answer\n\nObjectiveSecond purchase within 60 days\n\nAudienceFirst-time buyers who consented to email\n\nRecommendationThree complements to the first order, in stock",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-31",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 31/34)",
+    "text": "Blog article | Published: 2026-12-17\nChannel and timingEmail, 10 days after delivery, at most one follow-up\n\nPrimary KPIRepeat purchase rate against a holdout\n\nGuardrailsUnsubscribes, returns, discount cost\n\nThis example ties back to the Monday meeting: a defined audience, a behaviour to change, a time limit and protection for margin and trust.\n\nReview it every month with both teams in the room: what moved, for whom, at what cost, and what we will test next.\n\nWhere this is heading\n\nSara may soon type: “a light watch for trail running, under €250”. A language model can turn that sentence into constraints, a knowledge graph can link brands, features and compatible products, and the recommender can rank what is actually in stock. Stated needs and observed behaviour then work together. The facts, prices and availability still have to be checked against reliable data.\n\nThe takeaway\n\nMarketing decides what value to create and why. Preference modeling estimates what each person is likely to value. Recommendation turns that estimate into something they see. Experiments tell us whether it helped.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-32",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 32/34)",
+    "text": "Blog article | Published: 2026-12-17\nRecommenders matter to online marketing because they join all four. The best ones do more than sell the next item: they help Sara find what she came for, and give her a reason to return.\n\nFrequently asked questions\n\nIs a recommender the same as personalization?\nNo. Personalization also covers timing, channel, wording and offers. Recommendation chooses which items to put forward.\n\nDo I need deep learning?\nNot to begin. Reliable event data and a tested baseline matter first.\n\nHow much data is enough?\nThere is no fixed number. Compare against popularity on held-out data: if the model does not win, keep the simpler one.\n\nCan recommendations hurt a brand?\nYes, when they are intrusive, repetitive or push poor products. Give people a way to hide items and correct their interests.\n\nHow do I explain the value to finance?\nTranslate every metric into incremental margin after cost, measured against a holdout group, then report ROI and payback with a range rather than a single number.\n\nReferences and further reading\n\n- Linden, G., Smith, B., York, J. (2003). Amazon.com recommendations: item-to-item collaborative filtering. IEEE Internet Computing.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-33",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 33/34)",
+    "text": "Blog article | Published: 2026-12-17\n- Hu, Y., Koren, Y., Volinsky, C. (2008). Collaborative filtering for implicit feedback datasets. ICDM.\n\n- Koren, Y., Bell, R., Volinsky, C. (2009). Matrix factorization techniques for recommender systems. Computer.\n\n- Rendle, S. et al. (2009). BPR: Bayesian personalized ranking from implicit feedback. UAI.\n\n- Gomez-Uribe, C., Hunt, N. (2015). The Netflix recommender system: algorithms, business value, and innovation. ACM TMIS.\n\n- Covington, P., Adams, J., Sargin, E. (2016). Deep neural networks for YouTube recommendations. RecSys.\n\n- Chandra, S. et al. (2022). Personalization in personalized marketing: trends and ways forward. Psychology & Marketing. doi.org/10.1002/mar.21670\n\n- Stalidis, G. et al. (2023). Recommendation systems for e-shopping: review of techniques for retail and sustainable marketing. Sustainability, 15(23), 16151. doi.org/10.3390/su152316151\n\n- Gutierrez, P., Gérardy, J.-Y. (2017). Causal inference and uplift modelling: a review of the literature. PMLR, 67.\n\n- Ricci, F., Rokach, L., Shapira, B. (eds.) (2022). Recommender Systems Handbook, 3rd ed. Springer.\n\n- Carbonell, J., Goldstein, J. (1998). The use of MMR, diversity-based reranking. SIGIR.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
+    "id": "blogger-6716580702431335846-part-34",
+    "category": "blogger",
+    "title": "Beyond the Click: How Recommender Systems Power Modern Marketing (Part 34/34)",
+    "text": "Blog article | Published: 2026-12-17\n- Herlocker, J. et al. (2004). Evaluating collaborative filtering recommender systems. ACM TOIS.\n\n- Ziegler, C.-N. et al. (2005). Improving recommendation lists through topic diversification. WWW.\n\n- Ge, M., Delgado-Battenfeld, C., Jannach, D. (2010). Beyond accuracy: evaluating recommender systems by coverage and serendipity. RecSys.\n\n- Vargas, S., Castells, P. (2011). Rank and relevance in novelty and diversity metrics for recommender systems. RecSys.",
+    "keywords": [
+      "blog",
+      "article"
+    ],
+    "url": "https://8-chems.blogspot.com/2026/12/beyond-click-how-recommender-systems.html"
+  },
+  {
     "id": "blogger-9159646958758933854-part-1",
     "category": "blogger",
     "title": "Apache HugeGraph for Retail, Part 1: Graph Modelling, Architecture and the Road to Production (Part 1/42)",

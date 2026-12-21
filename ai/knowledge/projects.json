@@ -3,7 +3,7 @@
     "id": "projects-overview",
     "category": "projects",
     "title": "Data Science, AI & Software Projects Overview",
-    "text": "Portfolio projects summary: 119 GitHub repositories (52 with detailed documentation) and 319 Kaggle notebooks. Main technologies and domains: GitHub, Software Development, Python, Java, C++, JavaScript. Notable documented projects: OpenBio Intel (Open-source clinical market intelligence for biopharma — the AlphaSense/Cortellis alternative you can self-host. LangGra); Pharma Intelligence Os Production (We Do Care Global — Pharma-Intelligence-Os-Next); Pharmacovigilance Agent (Governed pharmacovigilance (drug-safety) ICSR intake agent on Amazon Bedrock AgentCore: live openFDA/FAERS lookup, deter); Sentinel Pv (a pharmacovigilance agent that finds symptoms in modern day slang); Open Healthcare Agentic Platform (Vendor-neutral, open-source healthcare Agentic AI platform using Gemma 4, LangGraph, MCP, Docker, Kubernetes, vLLM, and ); Ai Medical Clinic (AI Medical Clinic: agentic medical office workflow automation API with EHR/FHIR utilities, OpenAI-compatible integration); MediTwin AI (MediTwin-AI is an AI-powered healthcare platform with Patient, Doctor, and Admin modules, medical report intelligence, c); Hcls Ai Agents (Governed AI agents for life sciences (pharma, biotech, CRO) — 8 agents covering regulatory writing, pharmacovigilance, c); Marketingskills (Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering); Ragflow (RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure); Coursjs (Cours de Javascript (slides)); Understand Anything (Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ); Semantica (Graph-Native Infrastructure for Context and Accountable AI Systems); Awesome Geo (Curated generative engine optimization resources for AI search and answer visibility); Generative Recommenders (Repository hosting code for \"Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative R).",
+    "text": "Portfolio projects summary: 119 GitHub repositories (52 with detailed documentation) and 319 Kaggle notebooks. Main technologies and domains: GitHub, Software Development, Python, Java, C++, JavaScript. Notable documented projects: Understand Anything (Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ); OpenBio Intel (Open-source clinical market intelligence for biopharma — the AlphaSense/Cortellis alternative you can self-host. LangGra); Pharma Intelligence Os Production (We Do Care Global — Pharma-Intelligence-Os-Next); Pharmacovigilance Agent (Governed pharmacovigilance (drug-safety) ICSR intake agent on Amazon Bedrock AgentCore: live openFDA/FAERS lookup, deter); Sentinel Pv (a pharmacovigilance agent that finds symptoms in modern day slang); Open Healthcare Agentic Platform (Vendor-neutral, open-source healthcare Agentic AI platform using Gemma 4, LangGraph, MCP, Docker, Kubernetes, vLLM, and ); Ai Medical Clinic (AI Medical Clinic: agentic medical office workflow automation API with EHR/FHIR utilities, OpenAI-compatible integration); MediTwin AI (MediTwin-AI is an AI-powered healthcare platform with Patient, Doctor, and Admin modules, medical report intelligence, c); Hcls Ai Agents (Governed AI agents for life sciences (pharma, biotech, CRO) — 8 agents covering regulatory writing, pharmacovigilance, c); Marketingskills (Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering); Ragflow (RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure); Coursjs (Cours de Javascript (slides)); Semantica (Graph-Native Infrastructure for Context and Accountable AI Systems); Awesome Geo (Curated generative engine optimization resources for AI search and answer visibility); Generative Recommenders (Repository hosting code for \"Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative R).",
     "keywords": [
       "projects",
       "data science",
@@ -19,6 +19,17 @@
       "JavaScript"
     ],
     "url": "https://github.com/8-chems"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-understand-anything",
+    "category": "projects",
+    "title": "Understand Anything",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-09-05. Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/Understand-Anything"
   },
   {
     "id": "proj-github-https-github-com-8-chems-openbio-intel",
@@ -140,17 +151,6 @@
       "Software Development"
     ],
     "url": "https://github.com/8-chems/CoursJS"
-  },
-  {
-    "id": "proj-github-https-github-com-8-chems-understand-anything",
-    "category": "projects",
-    "title": "Understand Anything",
-    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-09-05. Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. Technologies & topics: GitHub, Software Development.",
-    "keywords": [
-      "GitHub",
-      "Software Development"
-    ],
-    "url": "https://github.com/8-chems/Understand-Anything"
   },
   {
     "id": "proj-github-https-github-com-8-chems-semantica",
