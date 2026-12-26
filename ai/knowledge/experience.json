@@ -1,62 +1,86 @@
 [
   {
-    "id": "exp-academic-lipade",
+    "id": "exp-academic-uxlab",
     "category": "experience",
-    "title": "Data Scientist / R&D Engineer, LIPADE (Paris) (2025 - Present)",
-    "text": "Academic experience (2025 - Present): Data Scientist / R&D Engineer, LIPADE (Paris). Knowledge-graph validation of LLM-generated data: entity resolution, SPARQL rules, graph embeddings, confidence scoring and FastAPI endpoints.",
+    "title": "Data Scientist (Intern), Recommender Systems, UX Lab, Free University of Bolzano (Dec 2019 - Nov 2020)",
+    "text": "Academic experience (Dec 2019 - Nov 2020): Data Scientist (Intern), Recommender Systems, UX Lab, Free University of Bolzano. Built hotel, movie and session-based recommenders using ratings, reviews and sentiment, balancing relevance, diversity and long-tail coverage.",
     "keywords": [
       "academic",
-      "Data Scientist / R&D Engineer, LIPADE (Paris)",
-      "2025 - Present"
+      "Data Scientist (Intern), Recommender Systems, UX Lab, Free University of Bolzano",
+      "Dec 2019 - Nov 2020"
     ],
     "url": ""
   },
   {
-    "id": "exp-academic-litan-estin",
+    "id": "exp-academic-labged",
     "category": "experience",
-    "title": "Data Science & AI Researcher & Tutor (2022 - 2025)",
-    "text": "Academic experience (2022 - 2025): Data Science & AI Researcher & Tutor. Since 2022, I have been working at LITAN Lab, ESTIN, focusing on Data Science and AI while tutoring courses in the domain.",
+    "title": "PhD Researcher, Recommendation Systems, LabGED, Badji Mokhtar University (Jun 2016 - Nov 2020)",
+    "text": "Academic experience (Jun 2016 - Nov 2020): PhD Researcher, Recommendation Systems, LabGED, Badji Mokhtar University. Designed multi-objective recommendation algorithms for relevance, diversity, novelty and coverage. PhD defended in June 2021.",
     "keywords": [
       "academic",
-      "Data Science & AI Researcher & Tutor",
-      "2022 - 2025"
+      "PhD Researcher, Recommendation Systems, LabGED, Badji Mokhtar University",
+      "Jun 2016 - Nov 2020"
     ],
     "url": ""
   },
   {
-    "id": "exp-academic-researcher-developement",
+    "id": "exp-academic-tutoring",
     "category": "experience",
-    "title": "Researcher and developement (Ongoing)",
-    "text": "Academic experience (Ongoing): Researcher and developement. Former PhD student within the laboratory LabGed , and currently an active researcher at LITAN LAB, ESTIN.",
+    "title": "Engineering Tutoring (2022 - Present)",
+    "text": "Academic experience (2022 - Present): Engineering Tutoring. Tutoring engineering students and junior profiles in programming and data science: tutorials, labs and project supervision.",
     "keywords": [
       "academic",
-      "Researcher and developement",
-      "Ongoing"
+      "Engineering Tutoring",
+      "2022 - Present"
     ],
-    "url": "http://labged.univ-annaba.dz"
+    "url": ""
   },
   {
-    "id": "exp-professional-data-management-engineer",
+    "id": "exp-professional-lipade",
     "category": "experience",
-    "title": "Data Management Engineer (2021 - 2022)",
-    "text": "Professional experience (2021 - 2022): Data Management Engineer. As an Odoo developer and business analyst at Nechma Group Company , I collaborated within a team to analyze company needs and proposed solutions for automating information processes.",
+    "title": "Data Scientist / R&D Engineer, Knowledge Graphs & LLMs, LIPADE (Paris) (Sep 2025 - Present)",
+    "text": "Professional experience (Sep 2025 - Present): Data Scientist / R&D Engineer, Knowledge Graphs & LLMs, LIPADE (Paris). Developing a proof-of-concept pipeline that checks LLM-generated claims against knowledge graphs: entity linking and resolution, SPARQL validation, graph embedding confidence scores and FastAPI endpoints.",
     "keywords": [
       "professional",
-      "Data Management Engineer",
-      "2021 - 2022"
+      "Data Scientist / R&D Engineer, Knowledge Graphs & LLMs, LIPADE (Paris)",
+      "Sep 2025 - Present"
     ],
-    "url": "https://web.facebook.com/NechmaGroup/"
+    "url": ""
   },
   {
-    "id": "exp-professional-freelance-web-developer",
+    "id": "exp-professional-swap-bari",
     "category": "experience",
-    "title": "Freelance Web Developer (2018 - 2021)",
-    "text": "Professional experience (2018 - 2021): Freelance Web Developer. I worked on various web applications using React, VueJS, and Bootstrap. View some open-source samples.",
+    "title": "R&D Engineer, AI & Geospatial Systems, SWAP Research Group, University of Bari (Dec 2024 - Aug 2025)",
+    "text": "Professional experience (Dec 2024 - Aug 2025): R&D Engineer, AI & Geospatial Systems, SWAP Research Group, University of Bari. Co-developed an environmental management AI platform: retrieval-augmented generation over geospatial and text data, satellite image segmentation and a multimodal LLM question-answering interface.",
     "keywords": [
       "professional",
-      "Freelance Web Developer",
-      "2018 - 2021"
+      "R&D Engineer, AI & Geospatial Systems, SWAP Research Group, University of Bari",
+      "Dec 2024 - Aug 2025"
     ],
-    "url": "https://github.com/8-chems?tab=repositories&type=source&language=javascript"
+    "url": ""
+  },
+  {
+    "id": "exp-professional-litane",
+    "category": "experience",
+    "title": "Data Scientist / R&D Engineer, LiTANE Laboratory, ESTIN (Béjaïa) (Mar 2022 - Aug 2025)",
+    "text": "Professional experience (Mar 2022 - Aug 2025): Data Scientist / R&D Engineer, LiTANE Laboratory, ESTIN (Béjaïa). Built recommendation, NLP and knowledge graph pipelines: multimodal and news recommenders, churn analysis, retrieval benchmarking, an OWL/RDF graph of the Algerian Official Journal and LLM-based tools with the start-up KABAS.",
+    "keywords": [
+      "professional",
+      "Data Scientist / R&D Engineer, LiTANE Laboratory, ESTIN (Béjaïa)",
+      "Mar 2022 - Aug 2025"
+    ],
+    "url": ""
+  },
+  {
+    "id": "exp-professional-nechma",
+    "category": "experience",
+    "title": "ERP Business Analyst, Nechma Technology (Annaba) (Nov 2020 - Mar 2022)",
+    "text": "Professional experience (Nov 2020 - Mar 2022): ERP Business Analyst, Nechma Technology (Annaba). Customized Odoo modules for sales, inventory, accounting and HR, and built KPI dashboards and automated reports with Python and PostgreSQL.",
+    "keywords": [
+      "professional",
+      "ERP Business Analyst, Nechma Technology (Annaba)",
+      "Nov 2020 - Mar 2022"
+    ],
+    "url": ""
   }
 ]
