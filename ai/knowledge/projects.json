@@ -3,7 +3,7 @@
     "id": "projects-overview",
     "category": "projects",
     "title": "Data Science, AI & Software Projects Overview",
-    "text": "Portfolio projects summary: 0 GitHub repositories (0 with detailed documentation) and 0 Kaggle notebooks.",
+    "text": "Portfolio projects summary: 119 GitHub repositories (52 with detailed documentation) and 319 Kaggle notebooks. Main technologies and domains: GitHub, Software Development, Python, Java, C++, JavaScript. Notable documented projects: Understand Anything (Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ); OpenBio Intel (Open-source clinical market intelligence for biopharma — the AlphaSense/Cortellis alternative you can self-host. LangGra); Pharma Intelligence Os Production (We Do Care Global — Pharma-Intelligence-Os-Next); Pharmacovigilance Agent (Governed pharmacovigilance (drug-safety) ICSR intake agent on Amazon Bedrock AgentCore: live openFDA/FAERS lookup, deter); Sentinel Pv (a pharmacovigilance agent that finds symptoms in modern day slang); Open Healthcare Agentic Platform (Vendor-neutral, open-source healthcare Agentic AI platform using Gemma 4, LangGraph, MCP, Docker, Kubernetes, vLLM, and ); Ai Medical Clinic (AI Medical Clinic: agentic medical office workflow automation API with EHR/FHIR utilities, OpenAI-compatible integration); MediTwin AI (MediTwin-AI is an AI-powered healthcare platform with Patient, Doctor, and Admin modules, medical report intelligence, c); Hcls Ai Agents (Governed AI agents for life sciences (pharma, biotech, CRO) — 8 agents covering regulatory writing, pharmacovigilance, c); Marketingskills (Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering); Ragflow (RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure); Coursjs (Cours de Javascript (slides)); Semantica (Graph-Native Infrastructure for Context and Accountable AI Systems); Awesome Geo (Curated generative engine optimization resources for AI search and answer visibility); Generative Recommenders (Repository hosting code for \"Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative R).",
     "keywords": [
       "projects",
       "data science",
@@ -11,8 +11,585 @@
       "AI",
       "GitHub",
       "Kaggle",
-      "overview"
+      "overview",
+      "Software Development",
+      "Python",
+      "Java",
+      "C++",
+      "JavaScript"
     ],
     "url": "https://github.com/8-chems"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-understand-anything",
+    "category": "projects",
+    "title": "Understand Anything",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-09-05. Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/Understand-Anything"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-openbio-intel",
+    "category": "projects",
+    "title": "OpenBio Intel",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-11-24. Open-source clinical market intelligence for biopharma — the AlphaSense/Cortellis alternative you can self-host. LangGraph agents over ClinicalTrials.gov, FDA approvals & rejection letters, PubMed, SEC filings, FAERS, and a RxNorm knowledge graph. Technologies & topics: Python.",
+    "keywords": [
+      "GitHub",
+      "Python"
+    ],
+    "url": "https://github.com/8-chems/OpenBio-Intel"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-pharma-intelligence-os-production",
+    "category": "projects",
+    "title": "Pharma Intelligence Os Production",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-11-17. We Do Care Global — Pharma-Intelligence-Os-Next Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/Pharma-Intelligence-Os-Production"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-pharmacovigilance-agent",
+    "category": "projects",
+    "title": "Pharmacovigilance Agent",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-09-09. Governed pharmacovigilance (drug-safety) ICSR intake agent on Amazon Bedrock AgentCore: live openFDA/FAERS lookup, deterministic ICH E2B(R3) seriousness + reporting-clock rules engine, fail-closed PHI masking, Cedar deny-by-default authz, WORM audit, and a human sign-off gate (never self-submits). 30/30 live in ENFORCE. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/pharmacovigilance_agent"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-sentinel-pv",
+    "category": "projects",
+    "title": "Sentinel Pv",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-02-04. a pharmacovigilance agent that finds symptoms in modern day slang Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/sentinel-pv"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-open-healthcare-agentic-platform",
+    "category": "projects",
+    "title": "Open Healthcare Agentic Platform",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-10-28. Vendor-neutral, open-source healthcare Agentic AI platform using Gemma 4, LangGraph, MCP, Docker, Kubernetes, vLLM, and OpenTelemetry. Build, deploy, scale, and observe self-hosted AI agents with evidence-grounded healthcare discovery. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/open-healthcare-agentic-platform"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-ai-medical-clinic",
+    "category": "projects",
+    "title": "Ai Medical Clinic",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-10-30. AI Medical Clinic: agentic medical office workflow automation API with EHR/FHIR utilities, OpenAI-compatible integration, human review, audit logs, patient intake, prior authorization, referrals, and clinic admin modules. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/ai-medical-clinic"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-meditwin-ai",
+    "category": "projects",
+    "title": "MediTwin AI",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-10-04. MediTwin-AI is an AI-powered healthcare platform with Patient, Doctor, and Admin modules, medical report intelligence, clinical AI, digital twin technology, RAG-based evidence support, explainable AI, hospital analytics, and secure healthcare data management. Built with React, FastAPI, PostgreSQL, and Docker for a scalable healthcare experience. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/MediTwin-AI"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-hcls-ai-agents",
+    "category": "projects",
+    "title": "Hcls Ai Agents",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-07-13. Governed AI agents for life sciences (pharma, biotech, CRO) — 8 agents covering regulatory writing, pharmacovigilance, clinical trial ops, site/patient matching, quality/CAPA, protocol design, RWE/HEOR, and medical affairs. Built on AWS with 21 CFR Part 11 controls, PHI masking, and human-in-the-loop gates. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/hcls-ai-agents"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-marketingskills",
+    "category": "projects",
+    "title": "Marketingskills",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-11-20. Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/marketingskills"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-ragflow",
+    "category": "projects",
+    "title": "Ragflow",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-11-21. RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/ragflow"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-coursjs",
+    "category": "projects",
+    "title": "Coursjs",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-02-11. Cours de Javascript (slides) Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/CoursJS"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-semantica",
+    "category": "projects",
+    "title": "Semantica",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-08-16. Graph-Native Infrastructure for Context and Accountable AI Systems Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/semantica"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-awesome-geo",
+    "category": "projects",
+    "title": "Awesome Geo",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-08-09. Curated generative engine optimization resources for AI search and answer visibility Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/awesome-geo"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-generative-recommenders",
+    "category": "projects",
+    "title": "Generative Recommenders",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-07-24. Repository hosting code for \"Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative Recommendations\" (https://arxiv.org/abs/2402.17152). Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/generative-recommenders"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-awesome-llm-based-text2sql",
+    "category": "projects",
+    "title": "Awesome LLM based Text2SQL",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-07-03. [TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on large language model-based text-to-SQL. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/Awesome-LLM-based-Text2SQL"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-memgraphrag",
+    "category": "projects",
+    "title": "Memgraphrag",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-06-20. [KDD 2026] MemGraphRAG: Memory-based Multi-Agent System for Graph Retrieval-Augmented Generation Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/MemGraphRAG"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-linearrag",
+    "category": "projects",
+    "title": "Linearrag",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-07-05. [ICLR 2026] LinearRAG: Linear Graph Retrieval Augmented Generation on Large-scale Corpora Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/LinearRAG"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-react",
+    "category": "projects",
+    "title": "React",
+    "text": "Platform: GitHub | Type: Development | Year: 2020 | Last updated: 2020-10-06. A declarative, efficient, and flexible JavaScript library for building user interfaces. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/react"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-eavelardev",
+    "category": "projects",
+    "title": "Eavelardev",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2024-03-18. My AI Portfolio Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/eavelardev"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-financial-data-science-notebooks",
+    "category": "projects",
+    "title": "Financial Data Science Notebooks",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2026-04-30. Practical financial data science examples applying statistics, time series analysis, graph analytics, backtesting, machine learning, natural language processing, neural networks and LLMs Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/financial-data-science-notebooks"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-factkg",
+    "category": "projects",
+    "title": "Factkg",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2025-04-22. Official repository of FactKG Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/FactKG"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-timesmamba",
+    "category": "projects",
+    "title": "Timesmamba",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2025-05-02. Mamba for Multivariate Time Series Forecasting Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/TimesMamba"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-attention-based-cnn-bilstm-battery-",
+    "category": "projects",
+    "title": "Attention based CNN BiLSTM Battery SOH Prediction",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2023-07-12. Attention-based CNN-BiLSTM for SOH prediction of lithium-ion batteries Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/Attention-based-CNN-BiLSTM-Battery-SOH-Prediction"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-state-of-health-estimation-of-elect",
+    "category": "projects",
+    "title": "State of Health Estimation of Electric Vehicle Batteries Using DeTransformer",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2024-02-06. Deep learning of lithium-ion battery SOH using the DeTransformer model learns the aging characteristics of the battery and then makes predictions about the battery SOH in order to monitor the health of batteries in electric vehicles. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/State-of-Health-Estimation-of-Electric-Vehicle-Batteries-Using-DeTransformer"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-soh-estimation-of-lithium-ion-batte",
+    "category": "projects",
+    "title": "SoH estimation of Lithium ion battery",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2025-01-12. State of health (SOH) prediction for Lithium-ion batteries using regression and LSTM Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/SoH_estimation_of_Lithium-ion_battery"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-cvae-rapid-soh-estimation-for-retir",
+    "category": "projects",
+    "title": "CVAE Rapid SOH Estimation for Retired Batteries Using Generated Data",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2024-10-12. Code for PulseBat dataset. We use conditional variational autoencoder to generate sufficient pulse voltage response data across random battery SOC retirement conditions, facilitating rapid, accurate and sustainable downstream SOH estimation tasks. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/CVAE-Rapid-SOH-Estimation-for-Retired-Batteries-Using-Generated-Data"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-nrp-2022-eee12",
+    "category": "projects",
+    "title": "NRP 2022 EEE12",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2025-08-22. LSTM and GRU model to predict the SOH of the batteries Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/NRP_2022_EEE12"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-sohbenchmark",
+    "category": "projects",
+    "title": "Sohbenchmark",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2023-12-23. A code library and benchmark study on SOH estimation of lithium-ion battery Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/SOHbenchmark"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-lithium-ion-battery-soh-prediction",
+    "category": "projects",
+    "title": "Lithium ion battery SOH Prediction",
+    "text": "Platform: GitHub | Type: Development | Year: 2026 | Last updated: 2025-04-14. The project analyzes battery cycling data to predict degradation patterns and performance metrics using both deep learning (LSTM) and traditional machine learning (XGBoost) approaches. The implementation enables accurate estimation of battery health, which is crucial for battery management systems in various applications. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/Lithium-ion_battery_SOH_Prediction"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-python-datascientist",
+    "category": "projects",
+    "title": "Python Datascientist",
+    "text": "Platform: GitHub | Type: Development | Year: 2025 | Last updated: 2025-10-07. Dépôt associé au cours Python pour data scientists (ENSAE 2e année) Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/python-datascientist"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-lecture-i2ml",
+    "category": "projects",
+    "title": "Lecture I2ml",
+    "text": "Platform: GitHub | Type: Development | Year: 2025 | Last updated: 2025-07-29. I2ML lecture repository Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/lecture_i2ml"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-novel-rag-system",
+    "category": "projects",
+    "title": "Novel Rag System",
+    "text": "Platform: GitHub | Type: Development | Year: 2025 | Last updated: 2025-07-11. Simple Novel Rag System based on faiss fb. Technologies & topics: Python.",
+    "keywords": [
+      "GitHub",
+      "Python"
+    ],
+    "url": "https://github.com/8-chems/novel-rag-system"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-llms-in-finance",
+    "category": "projects",
+    "title": "LLMs in Finance",
+    "text": "Platform: GitHub | Type: Development | Year: 2025 | Last updated: 2025-06-04. LLMs in Finance - Generative AI - AI Agents Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/LLMs-in-Finance"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-evershop",
+    "category": "projects",
+    "title": "Evershop",
+    "text": "Platform: GitHub | Type: Development | Year: 2023 | Last updated: 2023-07-08. 🛍️ NodeJS E-commerce Platform Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/evershop"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-portfolio",
+    "category": "projects",
+    "title": "Portfolio",
+    "text": "Platform: GitHub | Type: Development | Year: 2023 | Last updated: 2023-06-21. My self coded personal website build with React.js Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/Portfolio"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-recommender-systems-paper",
+    "category": "projects",
+    "title": "Recommender Systems Paper",
+    "text": "Platform: GitHub | Type: Development | Year: 2023 | Last updated: 2021-03-24. Must-read Papers for Recommender Systems (RS) Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/Recommender-Systems-Paper"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-pandas-exercises",
+    "category": "projects",
+    "title": "Pandas Exercises",
+    "text": "Platform: GitHub | Type: Development | Year: 2022 | Last updated: 2022-09-18. Practice your pandas skills! Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/pandas_exercises"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-data8assets",
+    "category": "projects",
+    "title": "Data8assets",
+    "text": "Platform: GitHub | Type: Development | Year: 2022 | Last updated: 2020-09-25. Assets for data8.org Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/data8assets"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-som-self-organizing-map",
+    "category": "projects",
+    "title": "SOM Self organizing map",
+    "text": "Platform: GitHub | Type: Development | Year: 2021 | Last updated: 2021-11-27. This a C# application that loads unlabeled data for clustering using SOM algorithm. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/SOM-Self-organizing-map"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-planini",
+    "category": "projects",
+    "title": "Planini",
+    "text": "Platform: GitHub | Type: Development | Year: 2021 | Last updated: 2016-06-29. Airline tickets booking android app. Technologies & topics: GitHub, Software Development.",
+    "keywords": [
+      "GitHub",
+      "Software Development"
+    ],
+    "url": "https://github.com/8-chems/planini"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-stack",
+    "category": "projects",
+    "title": "Stack",
+    "text": "Platform: GitHub | Type: Development | Year: 2017 | Last updated: 2016-08-12. The BITS Lab STACK tool for social media collection and analysis. Technologies & topics: Python.",
+    "keywords": [
+      "GitHub",
+      "Python"
+    ],
+    "url": "https://github.com/8-chems/stack"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-ranksys",
+    "category": "projects",
+    "title": "Ranksys",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2016-11-18. Java 8 Recommender Systems framework for novelty, diversity and much more Technologies & topics: Java.",
+    "keywords": [
+      "GitHub",
+      "Java"
+    ],
+    "url": "https://github.com/8-chems/RankSys"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-lenskit",
+    "category": "projects",
+    "title": "Lenskit",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2016-11-30. LensKit recommender toolkit. Technologies & topics: Java.",
+    "keywords": [
+      "GitHub",
+      "Java"
+    ],
+    "url": "https://github.com/8-chems/lenskit"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-happyresearch",
+    "category": "projects",
+    "title": "Happyresearch",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2014-12-11. A project intending to host my research codes Technologies & topics: Java.",
+    "keywords": [
+      "GitHub",
+      "Java"
+    ],
+    "url": "https://github.com/8-chems/HappyResearch"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-mahout",
+    "category": "projects",
+    "title": "Mahout",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2016-11-07. Mirror of Apache Mahout Technologies & topics: Java.",
+    "keywords": [
+      "GitHub",
+      "Java"
+    ],
+    "url": "https://github.com/8-chems/mahout"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-sifarish",
+    "category": "projects",
+    "title": "Sifarish",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2016-09-21. Content based and collaborative filtering based recommendation and personalization engine implementation on Hadoop and Storm Technologies & topics: Java.",
+    "keywords": [
+      "GitHub",
+      "Java"
+    ],
+    "url": "https://github.com/8-chems/sifarish"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-qmf",
+    "category": "projects",
+    "title": "Qmf",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2016-10-14. A fast and scalable C++ library for implicit-feedback matrix factorization models Technologies & topics: C++.",
+    "keywords": [
+      "GitHub",
+      "C++"
+    ],
+    "url": "https://github.com/8-chems/qmf"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-implicit-mf",
+    "category": "projects",
+    "title": "Implicit Mf",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2016-06-28. Implicit matrix factorization as outlined in http://yifanhu.net/PUB/cf.pdf. Technologies & topics: Python.",
+    "keywords": [
+      "GitHub",
+      "Python"
+    ],
+    "url": "https://github.com/8-chems/implicit-mf"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-implicit",
+    "category": "projects",
+    "title": "Implicit",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2016-10-20. Fast Python Collaborative Filtering for Implicit Datasets Technologies & topics: Python.",
+    "keywords": [
+      "GitHub",
+      "Python"
+    ],
+    "url": "https://github.com/8-chems/implicit"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-kmeans-mapreduce-thunders",
+    "category": "projects",
+    "title": "Kmeans Mapreduce Thunders",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2014-04-03. K-means on Map Reduce implementation (Python) for thunders locations clustering on South hemisphere Technologies & topics: Python.",
+    "keywords": [
+      "GitHub",
+      "Python"
+    ],
+    "url": "https://github.com/8-chems/kmeans_mapreduce_thunders"
+  },
+  {
+    "id": "proj-github-https-github-com-8-chems-svd-predict-movie-ratings",
+    "category": "projects",
+    "title": "Svd Predict Movie Ratings",
+    "text": "Platform: GitHub | Type: Development | Year: 2016 | Last updated: 2013-05-23. Movie Recommendation Engine based on Singular Value Decomposition Technologies & topics: JavaScript.",
+    "keywords": [
+      "GitHub",
+      "JavaScript"
+    ],
+    "url": "https://github.com/8-chems/svd-predict-movie-ratings"
   }
 ]
