@@ -3,13 +3,11 @@
     "id": "profile-overview",
     "category": "profile",
     "title": "Chemseddine Berbague — Profile & Overview",
-    "text": "Name: Chemseddine Berbague. Affiliation: Lipade. Location: France. Contact email: 8.chems@gmail.com.",
+    "text": "Name: Chemseddine Berbague.",
     "keywords": [
       "profile",
       "contact",
-      "Chemseddine Berbague",
-      "Lipade",
-      "France"
+      "Chemseddine Berbague"
     ],
     "url": ""
   },
@@ -17,7 +15,7 @@
     "id": "profile-biography",
     "category": "profile",
     "title": "Chemseddine Berbague — Biography",
-    "text": "Hi! I’m Chemseddine Berbague, and welcome to my little corner of the internet. I am a developer and a data scientist. I earned my Ph.D. from the University of Badji Mokhtar-Annaba, Algeria, in 2021. My research focuses on developing new ideas and solutions to improve the performance of recommender systems, which are critical in any customization system.\n\nI am the author of several publications in international conferences and journals, where I addressed the multi-objective recommendation quality problem by developing better collaborative filtering techniques. My current interests include improving evolutionary algorithms using deep learning and solving pressing real-world recommendation problems, particularly in health, education, and news applications.",
+    "text": "Hi, I’m Chemseddine Berbague, a data scientist and applied AI engineer. I work on machine learning, predictive analytics and intelligent systems, from data exploration to APIs and cloud deployment.\n\nI earned my Ph.D. in Computer Science from the University of Badji Mokhtar-Annaba in 2021, and have over nine years of research and development experience. My work covers recommender systems, forecasting, knowledge graphs and LLMs.\n\nI am open to freelance projects and research collaborations that turn data into reliable models and usable software.",
     "keywords": [
       "biography",
       "PhD",

@@ -31,7 +31,7 @@
     "id": "skill-machine-learning-models",
     "category": "skills",
     "title": "Technical Skills — Machine Learning & Models",
-    "text": "Regression & Statistical Forecasting Models: Linear & Regularized Regression, XGBoost & LightGBM Regressors, ARIMA / ARMA / GARCH, Prophet, CLV / LTV Modeling, Survival Models. Classification & Explainability: Classification, XGBoost, LightGBM, Random Forest, Churn Prediction (XGBoost + SHAP), SMOTE, Cross-Validation. Clustering, Segmentation & Association: Clustering (K-Means, DBSCAN), RFM Segmentation, Market Basket Analysis (Apriori, FP-Growth), Dimensionality Reduction (PCA, Kernel PCA), Feature Engineering. Deep Learning Models: PyTorch, TensorFlow, MLP, CNN, Siamese Networks, LSTM / GRU, Transformer, State Space Models (Mamba / SSM), VAE, Contrastive Learning, Diffusion Models, Reinforcement Learning (DQN). Recommendation Models: Collaborative Filtering, Content-Based & Hybrid Models, GRU4Rec, SASRec, BERT4Rec, Transformer4Rec, Two-Tower Retrieval, Learning to Rank, Novelty & Diversity Optimization, Browse-to-Buy Modeling, Long-Tail Catalog Exposure.",
+    "text": "Regression & Statistical Forecasting Models: Linear & Regularized Regression, XGBoost & LightGBM Regressors, ARIMA / ARMA / GARCH, Prophet, CLV / LTV Modeling, Survival Models. Classification & Explainability: Classification, XGBoost, LightGBM, Random Forest, Churn Prediction (XGBoost + SHAP), SMOTE, Cross-Validation. Clustering, Segmentation & Association: Clustering (K-Means, DBSCAN), RFM Segmentation, Market Basket Analysis (Apriori, FP-Growth), Dimensionality Reduction (PCA, Kernel PCA), Feature Engineering. Deep Learning Models: PyTorch, TensorFlow, MLP, CNN, Siamese Networks, LSTM / GRU, Transformer, State Space Models (Mamba / SSM), VAE, Contrastive Learning, Diffusion Models, Reinforcement Learning (DQN). Recommendation Models: Collaborative Filtering, Content-Based & Hybrid Models, GRU4Rec, SASRec, BERT4Rec, Transformer4Rec, Two-Tower Retrieval, Learning to Rank, Novelty & Diversity Optimization, Browse-to-Buy Modeling, Long-Tail Catalog Exposure. Anomaly Detection: Isolation Forest, Autoencoders, Statistical Outlier Detection. Generative AI & Knowledge Graphs: LLMs, RAG, LangGraph, SPARQL, TransE / RotatE.",
     "keywords": [
       "Machine Learning & Models",
       "ML & Models",
@@ -68,7 +68,15 @@
       "BERT4Rec",
       "Transformer4Rec",
       "Two-Tower Retrieval",
-      "Learning to Rank"
+      "Learning to Rank",
+      "Isolation Forest",
+      "Autoencoders",
+      "Statistical Outlier Detection",
+      "LLMs",
+      "RAG",
+      "LangGraph",
+      "SPARQL",
+      "TransE / RotatE"
     ],
     "url": ""
   },

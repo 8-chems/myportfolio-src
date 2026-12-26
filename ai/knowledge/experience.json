@@ -1,5 +1,17 @@
 [
   {
+    "id": "exp-academic-lipade",
+    "category": "experience",
+    "title": "Data Scientist / R&D Engineer, LIPADE (Paris) (2025 - Present)",
+    "text": "Academic experience (2025 - Present): Data Scientist / R&D Engineer, LIPADE (Paris). Knowledge-graph validation of LLM-generated data: entity resolution, SPARQL rules, graph embeddings, confidence scoring and FastAPI endpoints.",
+    "keywords": [
+      "academic",
+      "Data Scientist / R&D Engineer, LIPADE (Paris)",
+      "2025 - Present"
+    ],
+    "url": ""
+  },
+  {
     "id": "exp-academic-litan-estin",
     "category": "experience",
     "title": "Data Science & AI Researcher & Tutor (2022 - 2025)",

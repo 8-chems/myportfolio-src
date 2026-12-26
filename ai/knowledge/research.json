@@ -1,44 +1,5 @@
 [
   {
-    "id": "pub-an-overlapping-clustering-approach-for-precision-diversity-a",
-    "category": "research",
-    "title": "An Overlapping Clustering Approach for Precision, Diversity and Novelty-Aware Recommendations.",
-    "text": "Published research paper (2021) in Expert Systems with Applications. Title: An Overlapping Clustering Approach for Precision, Diversity and Novelty-Aware Recommendations.. Authors: Chemseddine Berbague, Karabadji Nour El-Islem, Seridi Hassina, Panagiotis Symeionidis, Yannis Manopolous, Wajdi Dhifli.",
-    "keywords": [
-      "publication",
-      "research",
-      "Expert Systems with Applications",
-      "2021"
-    ],
-    "url": "https://doi.org/10.1016/j.eswa.2021.114917"
-  },
-  {
-    "id": "pub-safe-and-effective-recommendation-of-drug-combinations-based",
-    "category": "research",
-    "title": "Safe and effective recommendation of drug combinations based on matrix co-factorization",
-    "text": "Published research paper (2023) in IEEE 36th international symposium on computer-based medical systems.. Title: Safe and effective recommendation of drug combinations based on matrix co-factorization. Authors: P Symeonidis, L Bellinazzi, C Berbague, M Zanker.",
-    "keywords": [
-      "publication",
-      "research",
-      "IEEE 36th international symposium on computer-based medical systems.",
-      "2023"
-    ],
-    "url": "https://ieeexplore.ieee.org/abstract/document/10178804/"
-  },
-  {
-    "id": "pub-sequence-aware-news-recommendations-by-combining-intra-with-",
-    "category": "research",
-    "title": "Sequence-aware news recommendations by combining intra-with inter-session user information.",
-    "text": "Published research paper (2022) in Information Retrieval Journal. Title: Sequence-aware news recommendations by combining intra-with inter-session user information.. Authors: P Symeonidis, D Chaltsev, C Berbague, M Zanker.",
-    "keywords": [
-      "publication",
-      "research",
-      "Information Retrieval Journal",
-      "2022"
-    ],
-    "url": "https://link.springer.com/article/10.1007/s10791-022-09415-w"
-  },
-  {
     "id": "interest-llms-knowledge-graphs",
     "category": "research",
     "title": "Neuro-Symbolic AI: LLMs & Knowledge Graphs",
@@ -75,6 +36,20 @@
       "E-Commerce Discovery",
       "Cross-Modal Visual Search",
       "Retention-Aware Ranking"
+    ],
+    "url": ""
+  },
+  {
+    "id": "interest-anomaly-detection",
+    "category": "research",
+    "title": "Anomaly Detection",
+    "text": "Research area (Applied ML): Finding unusual behavior in operational, financial and sequential data. Statistical detection: outlier and distribution-based methods. Model-based detection: Isolation Forest and autoencoders. Imbalanced data: evaluation suited to rare events. Applications: Fraud Detection, Operational Monitoring. Methods: Isolation Forest, Autoencoders.",
+    "keywords": [
+      "Anomaly Detection",
+      "Isolation Forest",
+      "Autoencoders",
+      "Fraud Detection",
+      "Operational Monitoring"
     ],
     "url": ""
   },
