@@ -112,6 +112,24 @@
           "Browse-to-Buy Modeling",
           "Long-Tail Catalog Exposure"
         ]
+      },
+      {
+        "name": "Anomaly Detection",
+        "skills": [
+          "Isolation Forest",
+          "Autoencoders",
+          "Statistical Outlier Detection"
+        ]
+      },
+      {
+        "name": "Generative AI & Knowledge Graphs",
+        "skills": [
+          "LLMs",
+          "RAG",
+          "LangGraph",
+          "SPARQL",
+          "TransE / RotatE"
+        ]
       }
     ]
   },

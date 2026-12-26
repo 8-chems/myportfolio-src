@@ -1,6 +1,12 @@
 {
   "academic": [
     {
+      "id": "lipade",
+      "title": "Data Scientist / R&D Engineer, LIPADE (Paris)",
+      "year": "2025 - Present",
+      "content": "Knowledge-graph validation of LLM-generated data: entity resolution, SPARQL rules, graph embeddings, confidence scoring and FastAPI endpoints."
+    },
+    {
       "id": "litan-estin",
       "title": "Data Science & AI Researcher & Tutor",
       "year": "2022 - 2025",

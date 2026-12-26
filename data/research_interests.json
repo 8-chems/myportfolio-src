@@ -58,6 +58,28 @@
     ]
   },
   {
+    "id": "anomaly_detection",
+    "title": "Anomaly Detection",
+    "shortTitle": "Anomaly Detection",
+    "badge": "Applied ML",
+    "icon": "flask",
+    "color": "#d97706",
+    "summary": "Finding unusual behavior in operational, financial and sequential data.",
+    "topics": [
+      "Statistical detection: outlier and distribution-based methods.",
+      "Model-based detection: Isolation Forest and autoencoders.",
+      "Imbalanced data: evaluation suited to rare events."
+    ],
+    "applications": [
+      "Fraud Detection",
+      "Operational Monitoring"
+    ],
+    "methods": [
+      "Isolation Forest",
+      "Autoencoders"
+    ]
+  },
+  {
     "id": "applied_nlp_multimodal",
     "title": "Applied NLP, Multimodal AI & Agentic RAG",
     "shortTitle": "Multimodal NLP & RAG",

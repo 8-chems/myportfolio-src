@@ -1,0 +1,45 @@
+[
+  {
+    "title": "Fact-checking LLM-generated catalog data",
+    "context": "LLM-written product data can carry wrong prices or mismatched attributes.",
+    "solution": "Claims are checked against knowledge graphs with SPARQL rules and embedding scores, then ranked for review.",
+    "tech": [
+      "SPARQL",
+      "Graph embeddings",
+      "FastAPI",
+      "Power BI"
+    ]
+  },
+  {
+    "title": "Retail demand forecasting",
+    "context": "Planning needs a demand estimate that can be explained.",
+    "solution": "Audited SAP sales data, built Prophet forecasts, evaluated them on held-out weeks and served them from Docker.",
+    "tech": [
+      "Prophet",
+      "pandas",
+      "FastAPI",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Recommendation and ranking",
+    "context": "Users need relevant results without losing catalog coverage.",
+    "solution": "Collaborative filtering and session-based models evaluated on relevance, diversity and novelty.",
+    "tech": [
+      "Python",
+      "Transformers",
+      "LightGBM",
+      "FastAPI"
+    ]
+  },
+  {
+    "title": "Enterprise HR and legal assistant",
+    "context": "Answers about internal documents must be traceable and protect personal data.",
+    "solution": "Hybrid retrieval with source citations, PII masking and automated faithfulness checks.",
+    "tech": [
+      "RAG",
+      "PostgreSQL",
+      "pgvector"
+    ]
+  }
+]

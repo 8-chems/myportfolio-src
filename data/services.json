@@ -1,0 +1,64 @@
+[
+  {
+    "title": "Predictive analytics and forecasting",
+    "description": "Predict demand and trends from historical data.",
+    "deliverables": [
+      "Forecasting models",
+      "Prediction APIs",
+      "Analytical reports"
+    ]
+  },
+  {
+    "title": "Anomaly detection",
+    "description": "Spot unusual patterns in operational, financial and sequential data.",
+    "deliverables": [
+      "Detection models",
+      "Monitoring",
+      "Alerting APIs"
+    ]
+  },
+  {
+    "title": "Recommendation systems",
+    "description": "Personalize and rank products or content.",
+    "deliverables": [
+      "Recommendation engines",
+      "Ranking models",
+      "Personalization APIs"
+    ]
+  },
+  {
+    "title": "Generative AI and knowledge graphs",
+    "description": "Build LLM applications grounded in structured knowledge.",
+    "deliverables": [
+      "RAG applications",
+      "AI assistants",
+      "Knowledge graph pipelines"
+    ]
+  },
+  {
+    "title": "ML engineering and deployment",
+    "description": "Turn experimental models into software you can run.",
+    "deliverables": [
+      "FastAPI services",
+      "Docker deployments",
+      "Cloud infrastructure"
+    ]
+  },
+  {
+    "title": "Tutoring and consulting for professionals",
+    "description": "Learn data science and apply it to your own work.",
+    "deliverables": [
+      "One-to-one tutoring",
+      "Team sessions",
+      "Applied consulting"
+    ]
+  },
+  {
+    "title": "Data and AI feasibility assessment",
+    "description": "A short first step to check whether your data can answer your question.",
+    "deliverables": [
+      "Data review",
+      "Recommended approach"
+    ]
+  }
+]
