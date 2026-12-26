@@ -1,36 +1,48 @@
 {
   "academic": [
     {
-      "id": "lipade",
-      "title": "Data Scientist / R&D Engineer, LIPADE (Paris)",
-      "year": "2025 - Present",
-      "content": "Knowledge-graph validation of LLM-generated data: entity resolution, SPARQL rules, graph embeddings, confidence scoring and FastAPI endpoints."
+      "id": "uxlab",
+      "title": "Data Scientist (Intern), Recommender Systems, UX Lab, Free University of Bolzano",
+      "year": "Dec 2019 - Nov 2020",
+      "content": "Built hotel, movie and session-based recommenders using ratings, reviews and sentiment, balancing relevance, diversity and long-tail coverage."
     },
     {
-      "id": "litan-estin",
-      "title": "Data Science & AI Researcher & Tutor",
-      "year": "2022 - 2025",
-      "content": "Since 2022, I have been working at LITAN Lab, ESTIN, focusing on Data Science and AI while tutoring courses in the domain."
+      "id": "labged",
+      "title": "PhD Researcher, Recommendation Systems, LabGED, Badji Mokhtar University",
+      "year": "Jun 2016 - Nov 2020",
+      "content": "Designed multi-objective recommendation algorithms for relevance, diversity, novelty and coverage. PhD defended in June 2021."
     },
     {
-      "id": "researcher/developement",
-      "title": "Researcher and developement",
-      "year": "Ongoing",
-      "content": "Former PhD student within the laboratory <a href='http://labged.univ-annaba.dz' target='_blank'><b>LabGed</b></a>, and currently an active researcher at LITAN LAB, ESTIN."
+      "id": "tutoring",
+      "title": "Engineering Tutoring",
+      "year": "2022 - Present",
+      "content": "Tutoring engineering students and junior profiles in programming and data science: tutorials, labs and project supervision."
     }
   ],
   "professional": [
     {
-      "id": "data_management_engineer",
-      "title": "Data Management Engineer",
-      "year": "2021 - 2022",
-      "content": "As an Odoo developer and business analyst at <a href='https://web.facebook.com/NechmaGroup/' target='_blank'>Nechma Group Company</a>, I collaborated within a team to analyze company needs and proposed solutions for automating information processes."
+      "id": "lipade",
+      "title": "Data Scientist / R&D Engineer, Knowledge Graphs & LLMs, LIPADE (Paris)",
+      "year": "Sep 2025 - Present",
+      "content": "Developing a proof-of-concept pipeline that checks LLM-generated claims against knowledge graphs: entity linking and resolution, SPARQL validation, graph embedding confidence scores and FastAPI endpoints."
     },
     {
-      "id": "freelance_web_developer",
-      "title": "Freelance Web Developer",
-      "year": "2018 - 2021",
-      "content": "I worked on various web applications using React, VueJS, and Bootstrap. <a href='https://github.com/8-chems?tab=repositories&type=source&language=javascript' target='_blank'>View some open-source samples.</a>"
+      "id": "swap-bari",
+      "title": "R&D Engineer, AI & Geospatial Systems, SWAP Research Group, University of Bari",
+      "year": "Dec 2024 - Aug 2025",
+      "content": "Co-developed an environmental management AI platform: retrieval-augmented generation over geospatial and text data, satellite image segmentation and a multimodal LLM question-answering interface."
+    },
+    {
+      "id": "litane",
+      "title": "Data Scientist / R&D Engineer, LiTANE Laboratory, ESTIN (Béjaïa)",
+      "year": "Mar 2022 - Aug 2025",
+      "content": "Built recommendation, NLP and knowledge graph pipelines: multimodal and news recommenders, churn analysis, retrieval benchmarking, an OWL/RDF graph of the Algerian Official Journal and LLM-based tools with the start-up KABAS."
+    },
+    {
+      "id": "nechma",
+      "title": "ERP Business Analyst, Nechma Technology (Annaba)",
+      "year": "Nov 2020 - Mar 2022",
+      "content": "Customized Odoo modules for sales, inventory, accounting and HR, and built KPI dashboards and automated reports with Python and PostgreSQL."
     }
   ]
 }
