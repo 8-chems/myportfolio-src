@@ -1,5 +1,37 @@
 [
   {
+    "title": "Myportfolio Src",
+    "institute": "GitHub",
+    "year": "2025",
+    "date": "2025-07-30",
+    "lastUpdated": "2026-12-26",
+    "description": "A HTML project hosted on GitHub.",
+    "detailedDescription": "# myportfolio-src\n## Overview\nNo description provided\n\n## Repository Details\n- Language: HTML\n- Stars: 0\n- Forks: 0\n- Created: 2025-07-30\n- Last Updated: 2026-12-26\n\n## Technologies Used\nHTML",
+    "category": "GitHub",
+    "type": "Development",
+    "status": "Done",
+    "tags": [
+      "HTML"
+    ],
+    "link": "https://github.com/8-chems/myportfolio-src"
+  },
+  {
+    "title": "Freelance Ai Platform",
+    "institute": "GitHub",
+    "year": "2026",
+    "date": "2026-12-21",
+    "lastUpdated": "2026-12-24",
+    "description": "A TypeScript project hosted on GitHub.",
+    "detailedDescription": "# freelance-ai-platform\n## Overview\nNo description provided\n\n## Repository Details\n- Language: TypeScript\n- Stars: 0\n- Forks: 0\n- Created: 2026-12-21\n- Last Updated: 2026-12-24\n\n## Technologies Used\nTypeScript",
+    "category": "GitHub",
+    "type": "Development",
+    "status": "Done",
+    "tags": [
+      "TypeScript"
+    ],
+    "link": "https://github.com/8-chems/freelance-ai-platform"
+  },
+  {
     "title": "Understand Anything",
     "institute": "GitHub",
     "year": "2026",
@@ -53,9 +85,9 @@
     "institute": "GitHub",
     "year": "2026",
     "date": "2026-12-09",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-24",
     "description": "A JavaScript project hosted on GitHub.",
-    "detailedDescription": "# portfolio-chatbot\n## Overview\nNo description provided\n\n## Repository Details\n- Language: JavaScript\n- Stars: 0\n- Forks: 0\n- Created: 2026-12-09\n- Last Updated: 2026-12-10\n\n## Technologies Used\nJavaScript",
+    "detailedDescription": "# portfolio-chatbot\n## Overview\nNo description provided\n\n## Repository Details\n- Language: JavaScript\n- Stars: 0\n- Forks: 0\n- Created: 2026-12-09\n- Last Updated: 2026-12-24\n\n## Technologies Used\nJavaScript",
     "category": "GitHub",
     "type": "Development",
     "status": "Done",
@@ -95,22 +127,6 @@
       "Python"
     ],
     "link": "https://github.com/8-chems/recommedner-aws"
-  },
-  {
-    "title": "Myportfolio Src",
-    "institute": "GitHub",
-    "year": "2025",
-    "date": "2025-07-30",
-    "lastUpdated": "2026-12-15",
-    "description": "A Python project hosted on GitHub.",
-    "detailedDescription": "# myportfolio-src\n## Overview\nNo description provided\n\n## Repository Details\n- Language: Python\n- Stars: 0\n- Forks: 0\n- Created: 2025-07-30\n- Last Updated: 2026-12-15\n\n## Technologies Used\nPython",
-    "category": "GitHub",
-    "type": "Development",
-    "status": "Done",
-    "tags": [
-      "Python"
-    ],
-    "link": "https://github.com/8-chems/myportfolio-src"
   },
   {
     "title": "OpenBio Intel",
@@ -1287,9 +1303,9 @@
     "institute": "GitHub",
     "year": "2021",
     "date": "2021-06-26",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-27",
     "description": "A HTML project hosted on GitHub.",
-    "detailedDescription": "# 8-chems.github.io\n## Overview\nNo description provided\n\n## Repository Details\n- Language: HTML\n- Stars: 0\n- Forks: 1\n- Created: 2021-06-26\n- Last Updated: 2026-12-09\n\n## Technologies Used\nHTML",
+    "detailedDescription": "# 8-chems.github.io\n## Overview\nNo description provided\n\n## Repository Details\n- Language: HTML\n- Stars: 0\n- Forks: 1\n- Created: 2021-06-26\n- Last Updated: 2026-12-27\n\n## Technologies Used\nHTML",
     "category": "GitHub",
     "type": "Development",
     "status": "Done",
